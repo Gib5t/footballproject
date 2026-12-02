@@ -19593,6 +19593,162 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 558499,
+   "comp": "Serie A",
+   "kickoff": "2026-12-06T11:30:00+00:00",
+   "home": "Genoa",
+   "away": "Torino",
+   "p1x2": {
+    "1": 0.3628,
+    "X": 0.2882,
+    "2": 0.349
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.3628
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7118
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.612
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.5461
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2071
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 561987,
+   "comp": "Championship",
+   "kickoff": "2026-12-06T12:00:00+00:00",
+   "home": "Burnley",
+   "away": "Preston NE",
+   "p1x2": {
+    "1": 0.3582,
+    "X": 0.2506,
+    "2": 0.3912
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.3912
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7494
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.54
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.5747
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2395
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 558815,
+   "comp": "Eredivisie",
+   "kickoff": "2026-12-06T11:15:00+00:00",
+   "home": "Heerenveen",
+   "away": "Cambuur",
+   "p1x2": {
+    "1": 0.4109,
+    "X": 0.2192,
+    "2": 0.3699
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4109
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7808
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.6969
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.6961
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2499
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -19632,7 +19788,7 @@
   "matches": 257,
   "brier": 0.6125606414785993
  },
- "updated": "2026-12-02T01:04:04.602104+00:00",
+ "updated": "2026-12-02T12:59:31.245131+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
