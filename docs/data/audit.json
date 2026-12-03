@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:08:07.826787+00:00",
+ "updated": "2026-12-03T17:07:00.745727+00:00",
  "demo": false,
  "minimum_prior_matches": 20,
  "method": "Rolling-date backtest on active-season results. Each forecast uses only finished matches from earlier calendar days in the same competition; same-day results are excluded. Baseline is the competition's smoothed prior outcome rate, without team information.",
