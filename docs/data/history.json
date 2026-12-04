@@ -17293,38 +17293,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.4646
+     "p": 0.4646,
+     "hit": 0
     },
     {
      "mk": "DC",
      "key": "1X",
      "player_id": null,
      "pick": "Double chance: Home or draw (1X)",
-     "p": 0.7655
+     "p": 0.7655,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.6853
+     "p": 0.6853,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "N",
      "player_id": null,
      "pick": "Both teams to score: No",
-     "p": 0.6261
+     "p": 0.6261,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.2621
+     "p": 0.2621,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   }
   },
   {
    "id": 564770,
@@ -21173,46 +21187,254 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 564769,
+   "comp": "La Liga",
+   "kickoff": "2026-12-07T20:00:00+00:00",
+   "home": "Sevilla FC",
+   "away": "M\u00e1laga",
+   "p1x2": {
+    "1": 0.5286,
+    "X": 0.2883,
+    "2": 0.1831
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.5286
+    },
+    {
+     "mk": "DC",
+     "key": "1X",
+     "player_id": null,
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8169
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.6876
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.6522
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.3083
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 558506,
+   "comp": "Serie A",
+   "kickoff": "2026-12-07T17:30:00+00:00",
+   "home": "Venezia FC",
+   "away": "Sassuolo",
+   "p1x2": {
+    "1": 0.4323,
+    "X": 0.2716,
+    "2": 0.2961
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4323
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7284
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5634
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.5126
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2552
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 558503,
+   "comp": "Serie A",
+   "kickoff": "2026-12-07T19:45:00+00:00",
+   "home": "Fiorentina",
+   "away": "Cagliari",
+   "p1x2": {
+    "1": 0.4177,
+    "X": 0.2417,
+    "2": 0.3406
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4177
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7583
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5783
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.6029
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2516
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 567367,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-07T20:15:00+00:00",
+   "home": "Alverca",
+   "away": "Moreirense",
+   "p1x2": {
+    "1": 0.3743,
+    "X": 0.292,
+    "2": 0.3338
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.3743
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.708
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.6259
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.5582
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2011
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
   "markets": [
    {
     "market": "1X2",
-    "n": 277,
-    "hit_rate": 0.5306859205776173,
-    "avg_prob": 0.5400873646209386
+    "n": 278,
+    "hit_rate": 0.5287769784172662,
+    "avg_prob": 0.5398158273381294
    },
    {
     "market": "OU",
-    "n": 277,
-    "hit_rate": 0.5667870036101083,
-    "avg_prob": 0.6364357400722025
+    "n": 278,
+    "hit_rate": 0.5683453237410072,
+    "avg_prob": 0.6366115107913672
    },
    {
     "market": "HTFT",
-    "n": 277,
-    "hit_rate": 0.3249097472924188,
-    "avg_prob": 0.3381833935018049
+    "n": 278,
+    "hit_rate": 0.3237410071942446,
+    "avg_prob": 0.3379097122302157
    },
    {
     "market": "DC",
-    "n": 229,
-    "hit_rate": 0.7903930131004366,
-    "avg_prob": 0.7981170305676847
+    "n": 230,
+    "hit_rate": 0.7913043478260869,
+    "avg_prob": 0.7979752173913035
    },
    {
     "market": "BTTS",
-    "n": 229,
-    "hit_rate": 0.5327510917030568,
-    "avg_prob": 0.6085589519650653
+    "n": 230,
+    "hit_rate": 0.5304347826086957,
+    "avg_prob": 0.6086352173913042
    }
   ],
   "stats": [],
-  "matches": 277,
-  "brier": 0.6115868697833935
+  "matches": 278,
+  "brier": 0.6121187314388489
  },
- "updated": "2026-12-03T17:07:00.745727+00:00",
+ "updated": "2026-12-04T14:15:58.454886+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -23570,6 +23792,87 @@
    "paper_stake": 1.01,
    "paper_profit": 1.29,
    "paper_balance_after": 103.21
+  },
+  {
+   "id": "2026-12-05-1",
+   "date": "2026-12-05",
+   "number": 1,
+   "legs": [
+    {
+     "match": "Leverkusen vs M'gladbach",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8794995660654412,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 74%, draw 14%, away 12%; Home or draw has the highest combined probability at 88%.",
+     "id": 565877,
+     "comp": "Bundesliga",
+     "kickoff": "2026-12-05T14:30:00+00:00",
+     "odds": 1.14,
+     "hit": null
+    },
+    {
+     "match": "CD Nacional vs SL Benfica",
+     "mk": "DC",
+     "key": "X2",
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.8720151914019321,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 13%, draw 16%, away 72%; Draw or away has the highest combined probability at 87%.",
+     "id": 567369,
+     "comp": "Primeira Liga",
+     "kickoff": "2026-12-05T15:30:00+00:00",
+     "odds": 1.15,
+     "hit": null
+    },
+    {
+     "match": "Paris FC vs Le Mans",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8698456615083153,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 71%, draw 16%, away 13%; Home or draw has the highest combined probability at 87%.",
+     "id": 559611,
+     "comp": "Ligue 1",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "odds": 1.15,
+     "hit": null
+    },
+    {
+     "match": "Monaco vs Angers SCO",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8639209216560855,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 67%, draw 20%, away 14%; Home or draw has the highest combined probability at 86%.",
+     "id": 559604,
+     "comp": "Ligue 1",
+     "kickoff": "2026-12-05T19:45:00+00:00",
+     "odds": 1.16,
+     "hit": null
+    },
+    {
+     "match": "Freiburg vs Hoffenheim",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8380212858772492,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 65%, draw 19%, away 16%; Home or draw has the highest combined probability at 84%.",
+     "id": 565881,
+     "comp": "Bundesliga",
+     "kickoff": "2026-12-05T14:30:00+00:00",
+     "odds": 1.19,
+     "hit": null
+    }
+   ],
+   "prob": 0.48298197543629673,
+   "odds": 2.07,
+   "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-04T14:15:58.454886+00:00",
+   "hit": null,
+   "paper_stake": 1.03,
+   "paper_profit": null,
+   "paper_balance_after": null
   }
  ],
  "journey_start_date": "2026-11-16",
@@ -23580,7 +23883,7 @@
   "balance": 103.21,
   "target": 100000.0,
   "stake_fraction": 0.01,
-  "total_staked": 8.01,
+  "total_staked": 9.04,
   "settled": 8,
   "wins": 5,
   "losses": 3,
