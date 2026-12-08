@@ -22229,38 +22229,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.5286
+     "p": 0.5286,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "1X",
      "player_id": null,
      "pick": "Double chance: Home or draw (1X)",
-     "p": 0.8169
+     "p": 0.8169,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.6876
+     "p": 0.6876,
+     "hit": 0
     },
     {
      "mk": "BTTS",
      "key": "N",
      "player_id": null,
      "pick": "Both teams to score: No",
-     "p": 0.6522
+     "p": 0.6522,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.3083
+     "p": 0.3083,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     6,
+     1
+    ],
+    "ht": [
+     2,
+     1
+    ]
+   }
   },
   {
    "id": 558506,
@@ -22281,38 +22295,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.4323
+     "p": 0.4323,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "12",
      "player_id": null,
      "pick": "Double chance: Home or away (12)",
-     "p": 0.7284
+     "p": 0.7284,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.5634
+     "p": 0.5634,
+     "hit": 0
     },
     {
      "mk": "BTTS",
      "key": "N",
      "player_id": null,
      "pick": "Both teams to score: No",
-     "p": 0.5126
+     "p": 0.5126,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.2552
+     "p": 0.2552,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   }
   },
   {
    "id": 558503,
@@ -22333,38 +22361,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.4177
+     "p": 0.4177,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "12",
      "player_id": null,
      "pick": "Double chance: Home or away (12)",
-     "p": 0.7583
+     "p": 0.7583,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.5783
+     "p": 0.5783,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "Y",
      "player_id": null,
      "pick": "Both teams to score: Yes",
-     "p": 0.6029
+     "p": 0.6029,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.2516
+     "p": 0.2516,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     3,
+     1
+    ],
+    "ht": [
+     2,
+     1
+    ]
+   }
   },
   {
    "id": 567367,
@@ -22385,38 +22427,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.3743
+     "p": 0.3743,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "12",
      "player_id": null,
      "pick": "Double chance: Home or away (12)",
-     "p": 0.708
+     "p": 0.708,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.6259
+     "p": 0.6259,
+     "hit": 0
     },
     {
      "mk": "BTTS",
      "key": "N",
      "player_id": null,
      "pick": "Both teams to score: No",
-     "p": 0.5582
+     "p": 0.5582,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.2011
+     "p": 0.2011,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     4,
+     2
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   }
   },
   {
    "id": 561990,
@@ -24029,46 +24085,358 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 564783,
+   "comp": "La Liga",
+   "kickoff": "2026-12-11T20:00:00+00:00",
+   "home": "Elche",
+   "away": "Sevilla FC",
+   "p1x2": {
+    "1": 0.1794,
+    "X": 0.1782,
+    "2": 0.6424
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.6424
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.8218
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.7347
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.6678
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.4177
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 558491,
+   "comp": "Serie A",
+   "kickoff": "2026-12-11T19:45:00+00:00",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "p1x2": {
+    "1": 0.2942,
+    "X": 0.2289,
+    "2": 0.4769
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.4769
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7711
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.6191
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.6268
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2982
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 565888,
+   "comp": "Bundesliga",
+   "kickoff": "2026-12-11T19:30:00+00:00",
+   "home": "HSV",
+   "away": "Schalke",
+   "p1x2": {
+    "1": 0.6047,
+    "X": 0.2133,
+    "2": 0.182
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.6047
+    },
+    {
+     "mk": "DC",
+     "key": "1X",
+     "player_id": null,
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.818
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5689
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.5402
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.3697
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 559602,
+   "comp": "Ligue 1",
+   "kickoff": "2026-12-11T19:45:00+00:00",
+   "home": "Auxerre",
+   "away": "Toulouse",
+   "p1x2": {
+    "1": 0.2526,
+    "X": 0.2636,
+    "2": 0.4838
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.4838
+    },
+    {
+     "mk": "DC",
+     "key": "X2",
+     "player_id": null,
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.7474
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5576
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.5193
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2836
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562006,
+   "comp": "Championship",
+   "kickoff": "2026-12-11T20:00:00+00:00",
+   "home": "Bolton",
+   "away": "Wrexham",
+   "p1x2": {
+    "1": 0.3404,
+    "X": 0.2626,
+    "2": 0.397
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.397
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7374
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5153
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.5307
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2421
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 567375,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-11T20:15:00+00:00",
+   "home": "Acad. Viseu",
+   "away": "Arouca",
+   "p1x2": {
+    "1": 0.3796,
+    "X": 0.2772,
+    "2": 0.3433
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.3796
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7228
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5727
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.5145
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2085
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
   "markets": [
    {
     "market": "1X2",
-    "n": 351,
-    "hit_rate": 0.5042735042735043,
-    "avg_prob": 0.5397592592592589
+    "n": 355,
+    "hit_rate": 0.5098591549295775,
+    "avg_prob": 0.5386152112676054
    },
    {
     "market": "OU",
-    "n": 351,
-    "hit_rate": 0.5527065527065527,
-    "avg_prob": 0.6375236467236468
+    "n": 355,
+    "hit_rate": 0.5492957746478874,
+    "avg_prob": 0.6372563380281692
    },
    {
     "market": "HTFT",
-    "n": 351,
-    "hit_rate": 0.31054131054131057,
-    "avg_prob": 0.338567236467236
+    "n": 355,
+    "hit_rate": 0.3154929577464789,
+    "avg_prob": 0.33761492957746436
    },
    {
     "market": "DC",
-    "n": 303,
-    "hit_rate": 0.7656765676567657,
-    "avg_prob": 0.7967669966996694
+    "n": 307,
+    "hit_rate": 0.7687296416938111,
+    "avg_prob": 0.7961954397394131
    },
    {
     "market": "BTTS",
-    "n": 303,
-    "hit_rate": 0.5148514851485149,
-    "avg_prob": 0.605960396039604
+    "n": 307,
+    "hit_rate": 0.511400651465798,
+    "avg_prob": 0.6056413680781759
    }
   ],
   "stats": [],
-  "matches": 351,
-  "brier": 0.6272097849572652
+  "matches": 355,
+  "brier": 0.6255631197464792
  },
- "updated": "2026-12-07T18:19:41.478757+00:00",
+ "updated": "2026-12-08T04:07:28.369353+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -25121,7 +25489,7 @@
      "comp": "La Liga",
      "kickoff": "2026-12-07T20:00:00+00:00",
      "odds": 1.23,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Fiorentina vs Cagliari",
@@ -25134,7 +25502,7 @@
      "comp": "Serie A",
      "kickoff": "2026-12-07T19:45:00+00:00",
      "odds": 1.32,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Venezia FC vs Sassuolo",
@@ -25147,13 +25515,77 @@
      "comp": "Serie A",
      "kickoff": "2026-12-07T17:30:00+00:00",
      "odds": 1.37,
-     "hit": null
+     "hit": 1
     }
    ],
    "prob": 0.4498096721468927,
    "odds": 2.22,
    "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns. Saved before kickoff; may update until locked.",
    "updated": "2026-12-06T22:18:07.299900+00:00",
+   "hit": 1
+  },
+  {
+   "id": "2026-12-08-1",
+   "date": "2026-12-08",
+   "number": 1,
+   "legs": [
+    {
+     "match": "Aston Villa vs PSG",
+     "mk": "OU",
+     "key": "O",
+     "pick": "Over 2.5",
+     "p": 0.8388054814026169,
+     "why": "Combined expected goals 4.61. Probability of 3+ goals is 84%, so Over 2.5 is the likelier side.",
+     "id": 575416,
+     "comp": "Champions League",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "odds": 1.19,
+     "hit": null
+    },
+    {
+     "match": "Bayern vs Slavia Praha",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8235743307710606,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 64%, draw 18%, away 18%; Home or draw has the highest combined probability at 82%.",
+     "id": 575417,
+     "comp": "Champions League",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "odds": 1.21,
+     "hit": null
+    },
+    {
+     "match": "Bar\u00e7a vs Man City",
+     "mk": "DC",
+     "key": "12",
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.8050674758740869,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 56%, draw 19%, away 24%; Home or away has the highest combined probability at 81%.",
+     "id": 575415,
+     "comp": "Champions League",
+     "kickoff": "2026-12-08T20:00:00+00:00",
+     "odds": 1.24,
+     "hit": null
+    },
+    {
+     "match": "Villarreal vs Sabah FK",
+     "mk": "DC",
+     "key": "12",
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.8042449989676461,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 51%, draw 20%, away 29%; Home or away has the highest combined probability at 80%.",
+     "id": 575413,
+     "comp": "Champions League",
+     "kickoff": "2026-12-08T17:45:00+00:00",
+     "odds": 1.24,
+     "hit": null
+    }
+   ],
+   "prob": 0.4472853899483552,
+   "odds": 2.24,
+   "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns. Saved before kickoff; may update until locked.",
+   "updated": "2026-12-08T04:07:28.369353+00:00",
    "hit": null
   }
  ],
@@ -26810,7 +27242,7 @@
      "comp": "La Liga",
      "kickoff": "2026-12-07T20:00:00+00:00",
      "odds": 1.23,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Fiorentina vs Cagliari",
@@ -26823,7 +27255,7 @@
      "comp": "Serie A",
      "kickoff": "2026-12-07T19:45:00+00:00",
      "odds": 1.32,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Venezia FC vs Sassuolo",
@@ -26836,7 +27268,7 @@
      "comp": "Serie A",
      "kickoff": "2026-12-07T17:30:00+00:00",
      "odds": 1.37,
-     "hit": null
+     "hit": 1
     }
    ],
    "prob": 0.4505105176928529,
@@ -26844,10 +27276,10 @@
    "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns.",
    "locked": true,
    "locked_at": "2026-12-06T15:08:58.993798+00:00",
-   "hit": null,
+   "hit": 1,
    "paper_stake": 1.04,
-   "paper_profit": null,
-   "paper_balance_after": null
+   "paper_profit": 1.27,
+   "paper_balance_after": 104.55
   },
   {
    "id": "2026-12-08-1",
@@ -26916,6 +27348,87 @@
    "paper_stake": 1.03,
    "paper_profit": null,
    "paper_balance_after": null
+  },
+  {
+   "id": "2026-12-09-1",
+   "date": "2026-12-09",
+   "number": 1,
+   "legs": [
+    {
+     "match": "Southampton vs Burnley",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.908564730113381,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 77%, draw 14%, away 9%; Home or draw has the highest combined probability at 91%.",
+     "id": 561997,
+     "comp": "Championship",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "odds": 1.1,
+     "hit": null
+    },
+    {
+     "match": "RC Lens vs Bod\u00f8/Glimt",
+     "mk": "OU",
+     "key": "O",
+     "pick": "Over 2.5",
+     "p": 0.880007805987283,
+     "why": "Combined expected goals 5.06. Probability of 3+ goals is 88%, so Over 2.5 is the likelier side.",
+     "id": 575315,
+     "comp": "Champions League",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "odds": 1.14,
+     "hit": null
+    },
+    {
+     "match": "Real Betis vs Como 1907",
+     "mk": "OU",
+     "key": "O",
+     "pick": "Over 2.5",
+     "p": 0.8557928202423147,
+     "why": "Combined expected goals 4.78. Probability of 3+ goals is 86%, so Over 2.5 is the likelier side.",
+     "id": 575422,
+     "comp": "Champions League",
+     "kickoff": "2026-12-09T17:45:00+00:00",
+     "odds": 1.17,
+     "hit": null
+    },
+    {
+     "match": "LASK vs Fenerbah\u00e7e",
+     "mk": "DC",
+     "key": "12",
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.829529458979585,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 63%, draw 17%, away 20%; Home or away has the highest combined probability at 83%.",
+     "id": 575317,
+     "comp": "Champions League",
+     "kickoff": "2026-12-09T20:00:00+00:00",
+     "odds": 1.21,
+     "hit": null
+    },
+    {
+     "match": "Lincoln City vs Stoke",
+     "mk": "DC",
+     "key": "X2",
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.8095734011380219,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 19%, draw 23%, away 58%; Draw or away has the highest combined probability at 81%.",
+     "id": 561999,
+     "comp": "Championship",
+     "kickoff": "2026-12-09T19:45:00+00:00",
+     "odds": 1.24,
+     "hit": null
+    }
+   ],
+   "prob": 0.4595143532176291,
+   "odds": 2.18,
+   "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-08T04:07:28.369353+00:00",
+   "hit": null,
+   "paper_stake": 1.05,
+   "paper_profit": null,
+   "paper_balance_after": null
   }
  ],
  "journey_start_date": "2026-11-16",
@@ -26923,14 +27436,14 @@
  "paper_simulation": {
   "started_at": "2026-11-16T23:19:08.593948+00:00",
   "starting_balance": 100.0,
-  "balance": 103.28,
+  "balance": 104.55,
   "target": 100000.0,
   "stake_fraction": 0.01,
-  "total_staked": 12.14,
-  "settled": 10,
-  "wins": 6,
+  "total_staked": 13.19,
+  "settled": 11,
+  "wins": 7,
   "losses": 4,
-  "profit": 3.28,
+  "profit": 4.55,
   "note": "Paper only. Stake is 1% of the simulated balance per qualifying Journey slip; paper returns use model fair odds, not bookmaker odds."
  }
 }
