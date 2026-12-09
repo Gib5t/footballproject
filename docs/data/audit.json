@@ -1,63 +1,63 @@
 {
- "updated": "2026-12-09T01:13:14.391625+00:00",
+ "updated": "2026-12-09T19:53:46.359364+00:00",
  "demo": false,
  "minimum_prior_matches": 20,
  "method": "Rolling-date backtest on active-season results. Each forecast uses only finished matches from earlier calendar days in the same competition; same-day results are excluded. Baseline is the competition's smoothed prior outcome rate, without team information.",
  "period": {
   "from_date": "2024-06-22",
-  "to_date": "2026-12-08"
+  "to_date": "2026-12-09"
  },
- "test_matches": 1511,
+ "test_matches": 1513,
  "overall": {
   "markets": {
    "1X2": {
-    "n": 1511,
+    "n": 1513,
     "top_pick_hit_rate": 0.4825,
-    "avg_top_pick_probability": 0.5235,
-    "brier": 0.6216,
-    "log_loss": 1.0343,
-    "baseline_brier": 0.6511,
-    "baseline_log_loss": 1.0772,
-    "brier_skill": 0.0453
+    "avg_top_pick_probability": 0.5234,
+    "brier": 0.6217,
+    "log_loss": 1.0345,
+    "baseline_brier": 0.6514,
+    "baseline_log_loss": 1.0778,
+    "brier_skill": 0.0456
    },
    "OU": {
-    "n": 1511,
-    "top_pick_hit_rate": 0.5566,
-    "avg_top_pick_probability": 0.6254,
-    "brier": 0.5047,
-    "log_loss": 0.7,
-    "baseline_brier": 0.4912,
-    "baseline_log_loss": 0.6848,
-    "brier_skill": -0.0275
+    "n": 1513,
+    "top_pick_hit_rate": 0.5558,
+    "avg_top_pick_probability": 0.6255,
+    "brier": 0.5054,
+    "log_loss": 0.7009,
+    "baseline_brier": 0.4913,
+    "baseline_log_loss": 0.6849,
+    "brier_skill": -0.0287
    },
    "BTTS": {
-    "n": 1511,
-    "top_pick_hit_rate": 0.5268,
+    "n": 1513,
+    "top_pick_hit_rate": 0.5261,
     "avg_top_pick_probability": 0.598,
-    "brier": 0.503,
-    "log_loss": 0.6974,
-    "baseline_brier": 0.4958,
-    "baseline_log_loss": 0.6896,
-    "brier_skill": -0.0144
+    "brier": 0.5035,
+    "log_loss": 0.6981,
+    "baseline_brier": 0.4962,
+    "baseline_log_loss": 0.69,
+    "brier_skill": -0.0148
    },
    "HTFT": {
-    "n": 1511,
-    "top_pick_hit_rate": 0.2905,
-    "avg_top_pick_probability": 0.3284,
-    "brier": 0.8246,
-    "log_loss": 1.9296,
-    "baseline_brier": 0.8466,
-    "baseline_log_loss": 2.0094,
-    "brier_skill": 0.026
+    "n": 1513,
+    "top_pick_hit_rate": 0.2908,
+    "avg_top_pick_probability": 0.3283,
+    "brier": 0.8247,
+    "log_loss": 1.9297,
+    "baseline_brier": 0.8467,
+    "baseline_log_loss": 2.0097,
+    "brier_skill": 0.0261
    }
   },
   "scoreline": {
-   "n": 1511,
-   "top_score_hit_rate": 0.1118,
+   "n": 1513,
+   "top_score_hit_rate": 0.1117,
    "avg_modal_score_probability": 0.1156,
-   "exact_score_log_loss": 3.1194,
+   "exact_score_log_loss": 3.1206,
    "most_common_predicted_score": "1-1",
-   "most_common_predicted_score_count": 625
+   "most_common_predicted_score_count": 626
   }
  },
  "competitions": [
@@ -179,58 +179,58 @@
   },
   {
    "competition": "Champions League",
-   "test_matches": 72,
+   "test_matches": 74,
    "period": {
     "from_date": "2026-10-14",
-    "to_date": "2026-12-08"
+    "to_date": "2026-12-09"
    },
    "markets": {
     "1X2": {
-     "n": 72,
-     "top_pick_hit_rate": 0.4722,
-     "avg_top_pick_probability": 0.5544,
-     "brier": 0.6261,
-     "log_loss": 1.031,
-     "baseline_brier": 0.6201,
-     "baseline_log_loss": 1.0303,
-     "brier_skill": -0.0096
+     "n": 74,
+     "top_pick_hit_rate": 0.473,
+     "avg_top_pick_probability": 0.5527,
+     "brier": 0.629,
+     "log_loss": 1.0367,
+     "baseline_brier": 0.6282,
+     "baseline_log_loss": 1.0428,
+     "brier_skill": -0.0013
     },
     "OU": {
-     "n": 72,
-     "top_pick_hit_rate": 0.7083,
-     "avg_top_pick_probability": 0.7458,
-     "brier": 0.4161,
-     "log_loss": 0.6092,
-     "baseline_brier": 0.4376,
-     "baseline_log_loss": 0.6315,
-     "brier_skill": 0.0491
+     "n": 74,
+     "top_pick_hit_rate": 0.6892,
+     "avg_top_pick_probability": 0.7445,
+     "brier": 0.4326,
+     "log_loss": 0.6294,
+     "baseline_brier": 0.4411,
+     "baseline_log_loss": 0.6352,
+     "brier_skill": 0.0193
     },
     "BTTS": {
-     "n": 72,
-     "top_pick_hit_rate": 0.625,
-     "avg_top_pick_probability": 0.7029,
-     "brier": 0.503,
-     "log_loss": 0.7075,
-     "baseline_brier": 0.4892,
-     "baseline_log_loss": 0.6834,
-     "brier_skill": -0.0282
+     "n": 74,
+     "top_pick_hit_rate": 0.6081,
+     "avg_top_pick_probability": 0.7017,
+     "brier": 0.5142,
+     "log_loss": 0.7206,
+     "baseline_brier": 0.497,
+     "baseline_log_loss": 0.6913,
+     "brier_skill": -0.0345
     },
     "HTFT": {
-     "n": 72,
-     "top_pick_hit_rate": 0.25,
-     "avg_top_pick_probability": 0.3435,
-     "brier": 0.8369,
-     "log_loss": 1.9395,
-     "baseline_brier": 0.8478,
-     "baseline_log_loss": 1.9911,
-     "brier_skill": 0.0128
+     "n": 74,
+     "top_pick_hit_rate": 0.2568,
+     "avg_top_pick_probability": 0.342,
+     "brier": 0.837,
+     "log_loss": 1.9402,
+     "baseline_brier": 0.8505,
+     "baseline_log_loss": 1.9993,
+     "brier_skill": 0.0159
     }
    },
    "scoreline": {
-    "n": 72,
-    "top_score_hit_rate": 0.0278,
-    "avg_modal_score_probability": 0.0849,
-    "exact_score_log_loss": 3.5721,
+    "n": 74,
+    "top_score_hit_rate": 0.027,
+    "avg_modal_score_probability": 0.0852,
+    "exact_score_log_loss": 3.5833,
     "most_common_predicted_score": "2-1",
     "most_common_predicted_score_count": 33
    }
