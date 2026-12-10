@@ -17185,6 +17185,214 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 558497,
+   "comp": "Serie A",
+   "kickoff": "2026-12-14T17:30:00+00:00",
+   "home": "Atalanta",
+   "away": "Genoa",
+   "p1x2": {
+    "1": 0.4932,
+    "X": 0.2124,
+    "2": 0.2944
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4932
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7876
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.7008
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.6894
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.314
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 558496,
+   "comp": "Serie A",
+   "kickoff": "2026-12-14T19:45:00+00:00",
+   "home": "Juventus",
+   "away": "Monza",
+   "p1x2": {
+    "1": 0.8319,
+    "X": 0.1098,
+    "2": 0.0583
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.8319
+    },
+    {
+     "mk": "DC",
+     "key": "1X",
+     "player_id": null,
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.9417
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.7273
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.5077
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.6129
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560684,
+   "comp": "Premier League",
+   "kickoff": "2026-12-14T20:00:00+00:00",
+   "home": "Hull City",
+   "away": "Tottenham",
+   "p1x2": {
+    "1": 0.3808,
+    "X": 0.3139,
+    "2": 0.3053
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.3808
+    },
+    {
+     "mk": "DC",
+     "key": "1X",
+     "player_id": null,
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.6947
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.6952
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.6184
+    },
+    {
+     "mk": "HTFT",
+     "key": "X/X",
+     "player_id": null,
+     "pick": "HT Draw / FT Draw (X/X)",
+     "p": 0.226
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 564778,
+   "comp": "La Liga",
+   "kickoff": "2026-12-14T20:00:00+00:00",
+   "home": "Espanyol",
+   "away": "Celta",
+   "p1x2": {
+    "1": 0.4722,
+    "X": 0.3232,
+    "2": 0.2046
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4722
+    },
+    {
+     "mk": "DC",
+     "key": "1X",
+     "player_id": null,
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.7954
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.7519
+    },
+    {
+     "mk": "BTTS",
+     "key": "N",
+     "player_id": null,
+     "pick": "Both teams to score: No",
+     "p": 0.6924
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2598
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -17224,7 +17432,7 @@
   "matches": 241,
   "brier": 0.63453287966805
  },
- "updated": "2026-12-10T05:34:51.463457+00:00",
+ "updated": "2026-12-10T21:54:27.457268+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
