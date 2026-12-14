@@ -16699,38 +16699,52 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.3509
+     "p": 0.3509,
+     "hit": 0
     },
     {
      "mk": "DC",
      "key": "X2",
      "player_id": null,
      "pick": "Double chance: Draw or away (X2)",
-     "p": 0.6812
+     "p": 0.6812,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.7347
+     "p": 0.7347,
+     "hit": 0
     },
     {
      "mk": "BTTS",
      "key": "N",
      "player_id": null,
      "pick": "Both teams to score: No",
-     "p": 0.6518
+     "p": 0.6518,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "X/X",
      "player_id": null,
      "pick": "HT Draw / FT Draw (X/X)",
-     "p": 0.2464
+     "p": 0.2464,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     2,
+     2
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   }
   },
   {
    "id": 560685,
@@ -16751,38 +16765,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.7462
+     "p": 0.7462,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "1X",
      "player_id": null,
      "pick": "Double chance: Home or draw (1X)",
-     "p": 0.9225
+     "p": 0.9225,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.5166
+     "p": 0.5166,
+     "hit": 0
     },
     {
      "mk": "BTTS",
      "key": "N",
      "player_id": null,
      "pick": "Both teams to score: No",
-     "p": 0.6496
+     "p": 0.6496,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.4935
+     "p": 0.4935,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": 560688,
@@ -16803,38 +16831,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.5172
+     "p": 0.5172,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "12",
      "player_id": null,
      "pick": "Double chance: Home or away (12)",
-     "p": 0.7748
+     "p": 0.7748,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.6086
+     "p": 0.6086,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "Y",
      "player_id": null,
      "pick": "Both teams to score: Yes",
-     "p": 0.6086
+     "p": 0.6086,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.3201
+     "p": 0.3201,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     4,
+     1
+    ],
+    "ht": [
+     1,
+     1
+    ]
+   }
   },
   {
    "id": 558495,
@@ -17185,38 +17227,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.445
+     "p": 0.445,
+     "hit": 0
     },
     {
      "mk": "DC",
      "key": "12",
      "player_id": null,
      "pick": "Double chance: Home or away (12)",
-     "p": 0.7894
+     "p": 0.7894,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.7351
+     "p": 0.7351,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "Y",
      "player_id": null,
      "pick": "Both teams to score: Yes",
-     "p": 0.7239
+     "p": 0.7239,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.2746
+     "p": 0.2746,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     0,
+     6
+    ],
+    "ht": [
+     0,
+     2
+    ]
+   }
   },
   {
    "id": 565891,
@@ -17501,38 +17557,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.4489
+     "p": 0.4489,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "12",
      "player_id": null,
      "pick": "Double chance: Home or away (12)",
-     "p": 0.7686
+     "p": 0.7686,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.6205
+     "p": 0.6205,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "Y",
      "player_id": null,
      "pick": "Both teams to score: Yes",
-     "p": 0.6327
+     "p": 0.6327,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.2719
+     "p": 0.2719,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     2,
+     1
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": 558489,
@@ -17553,38 +17623,52 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.438
+     "p": 0.438,
+     "hit": 0
     },
     {
      "mk": "DC",
      "key": "X2",
      "player_id": null,
      "pick": "Double chance: Draw or away (X2)",
-     "p": 0.721
+     "p": 0.721,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.6106
+     "p": 0.6106,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "N",
      "player_id": null,
      "pick": "Both teams to score: No",
-     "p": 0.5533
+     "p": 0.5533,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.2598
+     "p": 0.2598,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   }
   },
   {
    "id": 559594,
@@ -17605,38 +17689,52 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.4182
+     "p": 0.4182,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "12",
      "player_id": null,
      "pick": "Double chance: Home or away (12)",
-     "p": 0.7588
+     "p": 0.7588,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.5807
+     "p": 0.5807,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "Y",
      "player_id": null,
      "pick": "Both teams to score: Yes",
-     "p": 0.6048
+     "p": 0.6048,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.2462
+     "p": 0.2462,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     2
+    ],
+    "ht": [
+     1,
+     2
+    ]
+   }
   },
   {
    "id": 564780,
@@ -17657,38 +17755,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.8165
+     "p": 0.8165,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "1X",
      "player_id": null,
      "pick": "Double chance: Home or draw (1X)",
-     "p": 0.9271
+     "p": 0.9271,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.7951
+     "p": 0.7951,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "Y",
      "player_id": null,
      "pick": "Both teams to score: Yes",
-     "p": 0.5935
+     "p": 0.5935,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.5825
+     "p": 0.5825,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     5,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": 558497,
@@ -17903,40 +18015,40 @@
   "markets": [
    {
     "market": "1X2",
-    "n": 277,
-    "hit_rate": 0.4729241877256318,
-    "avg_prob": 0.5364999999999998
+    "n": 285,
+    "hit_rate": 0.47719298245614034,
+    "avg_prob": 0.5361101754385962
    },
    {
     "market": "OU",
-    "n": 277,
-    "hit_rate": 0.5992779783393501,
-    "avg_prob": 0.6484389891696758
+    "n": 285,
+    "hit_rate": 0.6035087719298246,
+    "avg_prob": 0.6484894736842112
    },
    {
     "market": "HTFT",
-    "n": 277,
-    "hit_rate": 0.30685920577617326,
-    "avg_prob": 0.33134476534296015
+    "n": 285,
+    "hit_rate": 0.3157894736842105,
+    "avg_prob": 0.3314999999999998
    },
    {
     "market": "DC",
-    "n": 229,
-    "hit_rate": 0.74235807860262,
-    "avg_prob": 0.7979729257641924
+    "n": 237,
+    "hit_rate": 0.7510548523206751,
+    "avg_prob": 0.7978025316455699
    },
    {
     "market": "BTTS",
-    "n": 229,
-    "hit_rate": 0.5589519650655022,
-    "avg_prob": 0.620628384279476
+    "n": 237,
+    "hit_rate": 0.5527426160337553,
+    "avg_prob": 0.6208527426160337
    }
   ],
   "stats": [],
-  "matches": 277,
-  "brier": 0.6449093055234661
+  "matches": 285,
+  "brier": 0.6394528744912285
  },
- "updated": "2026-12-13T20:50:15.391171+00:00",
+ "updated": "2026-12-14T05:30:42.444344+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -19199,7 +19311,7 @@
      "comp": "La Liga",
      "kickoff": "2026-12-13T20:00:00+00:00",
      "odds": 1.08,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Brighton Hove vs Everton",
@@ -19212,7 +19324,7 @@
      "comp": "Premier League",
      "kickoff": "2026-12-13T14:00:00+00:00",
      "odds": 1.09,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Inter vs Torino",
@@ -19258,7 +19370,7 @@
    "odds": 2.04,
    "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns. Saved before kickoff; may update until locked.",
    "updated": "2026-12-12T21:29:18.298474+00:00",
-   "hit": null
+   "hit": 1
   },
   {
    "id": "2026-12-14-1",
@@ -20930,7 +21042,7 @@
      "comp": "La Liga",
      "kickoff": "2026-12-13T20:00:00+00:00",
      "odds": 1.08,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Brighton Hove vs Everton",
@@ -20943,7 +21055,7 @@
      "comp": "Premier League",
      "kickoff": "2026-12-13T14:00:00+00:00",
      "odds": 1.08,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Inter vs Torino",
@@ -20990,10 +21102,10 @@
    "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns.",
    "locked": true,
    "locked_at": "2026-12-12T07:30:19.304674+00:00",
-   "hit": null,
+   "hit": 1,
    "paper_stake": 0.98,
-   "paper_profit": null,
-   "paper_balance_after": null
+   "paper_profit": 1.02,
+   "paper_balance_after": 98.15
   },
   {
    "id": "2026-12-14-1",
@@ -21069,14 +21181,14 @@
  "paper_simulation": {
   "started_at": "2026-11-16T23:19:08.593948+00:00",
   "starting_balance": 100.0,
-  "balance": 97.13,
+  "balance": 98.15,
   "target": 100000.0,
   "stake_fraction": 0.01,
   "total_staked": 15.99,
-  "settled": 14,
-  "wins": 5,
+  "settled": 15,
+  "wins": 6,
   "losses": 9,
-  "profit": -2.87,
+  "profit": -1.85,
   "note": "Paper only. Stake is 1% of the simulated balance per qualifying Journey slip; paper returns use model fair odds, not bookmaker odds."
  }
 }
