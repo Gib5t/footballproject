@@ -29541,38 +29541,52 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.6017
+     "p": 0.6017,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "1X",
      "player_id": null,
      "pick": "Double chance: Home or draw (1X)",
-     "p": 0.8416
+     "p": 0.8416,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.5731
+     "p": 0.5731,
+     "hit": 0
     },
     {
      "mk": "BTTS",
      "key": "N",
      "player_id": null,
      "pick": "Both teams to score: No",
-     "p": 0.584
+     "p": 0.584,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.3579
+     "p": 0.3579,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     3,
+     2
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": 558482,
@@ -29839,40 +29853,40 @@
   "markets": [
    {
     "market": "1X2",
-    "n": 461,
-    "hit_rate": 0.4837310195227766,
-    "avg_prob": 0.5382392624728847
+    "n": 462,
+    "hit_rate": 0.48484848484848486,
+    "avg_prob": 0.538376623376623
    },
    {
     "market": "OU",
-    "n": 461,
-    "hit_rate": 0.579175704989154,
-    "avg_prob": 0.6400663774403474
+    "n": 462,
+    "hit_rate": 0.577922077922078,
+    "avg_prob": 0.639921428571429
    },
    {
     "market": "HTFT",
-    "n": 461,
-    "hit_rate": 0.3123644251626898,
-    "avg_prob": 0.33787809110629025
+    "n": 462,
+    "hit_rate": 0.31385281385281383,
+    "avg_prob": 0.33792142857142815
    },
    {
     "market": "DC",
-    "n": 413,
-    "hit_rate": 0.7530266343825666,
-    "avg_prob": 0.7973651331719128
+    "n": 414,
+    "hit_rate": 0.7536231884057971,
+    "avg_prob": 0.7974719806763286
    },
    {
     "market": "BTTS",
-    "n": 413,
-    "hit_rate": 0.5399515738498789,
-    "avg_prob": 0.6090084745762713
+    "n": 414,
+    "hit_rate": 0.538647342995169,
+    "avg_prob": 0.6089480676328504
    }
   ],
   "stats": [],
-  "matches": 461,
-  "brier": 0.6437178123644252
+  "matches": 462,
+  "brier": 0.6428467466666666
  },
- "updated": "2026-12-15T00:21:13.352085+00:00",
+ "updated": "2026-12-15T11:54:42.569779+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -31335,7 +31349,7 @@
      "comp": "Primeira Liga",
      "kickoff": "2026-12-14T20:15:00+00:00",
      "odds": 1.19,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Espanyol vs Celta",
@@ -31368,7 +31382,7 @@
    "odds": 2.02,
    "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns. Saved before kickoff; may update until locked.",
    "updated": "2026-12-13T20:50:15.391171+00:00",
-   "hit": null
+   "hit": 0
   },
   {
    "id": "2026-12-18-1",
@@ -33522,7 +33536,7 @@
      "comp": "Primeira Liga",
      "kickoff": "2026-12-14T20:15:00+00:00",
      "odds": 1.19,
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Espanyol vs Celta",
