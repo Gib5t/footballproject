@@ -32877,6 +32877,58 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 567383,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-21T18:45:00+00:00",
+   "home": "Rio Ave",
+   "away": "SL Benfica",
+   "p1x2": {
+    "1": 0.0453,
+    "X": 0.0751,
+    "2": 0.8796
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.8796
+    },
+    {
+     "mk": "DC",
+     "key": "X2",
+     "player_id": null,
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.9547
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.8718
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.6096
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.659
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -32916,7 +32968,7 @@
   "matches": 463,
   "brier": 0.6427005332613391
  },
- "updated": "2026-12-17T12:17:13.281290+00:00",
+ "updated": "2026-12-17T19:36:55.670168+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
