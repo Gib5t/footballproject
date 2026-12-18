@@ -19989,6 +19989,110 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 560701,
+   "comp": "Premier League",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "p1x2": {
+    "1": 0.3324,
+    "X": 0.1892,
+    "2": 0.4783
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.4783
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.8108
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.836
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.8043
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.3047
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 564788,
+   "comp": "La Liga",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "home": "Athletic",
+   "away": "Real Betis",
+   "p1x2": {
+    "1": 0.4286,
+    "X": 0.2449,
+    "2": 0.3266
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4286
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7551
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5592
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.5868
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2507
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -20028,7 +20132,7 @@
   "matches": 289,
   "brier": 0.6419434439792391
  },
- "updated": "2026-12-17T19:36:55.670168+00:00",
+ "updated": "2026-12-18T11:55:32.008630+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -23154,6 +23258,74 @@
    "paper_stake": 0.97,
    "paper_profit": -0.97,
    "paper_balance_after": 97.18
+  },
+  {
+   "id": "2026-12-19-1",
+   "date": "2026-12-19",
+   "number": 1,
+   "legs": [
+    {
+     "match": "Leverkusen vs Frankfurt",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.850942241816456,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 70%, draw 15%, away 15%; Home or draw has the highest combined probability at 85%.",
+     "id": 565896,
+     "comp": "Bundesliga",
+     "kickoff": "2026-12-19T14:30:00+00:00",
+     "odds": 1.18,
+     "hit": null
+    },
+    {
+     "match": "Sevilla FC vs Santander",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8357790382296797,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 65%, draw 18%, away 16%; Home or draw has the highest combined probability at 84%.",
+     "id": 564797,
+     "comp": "La Liga",
+     "kickoff": "2026-12-19T13:00:00+00:00",
+     "odds": 1.2,
+     "hit": null
+    },
+    {
+     "match": "Valencia vs Espanyol",
+     "mk": "DC",
+     "key": "X2",
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.8222473090979685,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 18%, draw 26%, away 57%; Draw or away has the highest combined probability at 82%.",
+     "id": 564791,
+     "comp": "La Liga",
+     "kickoff": "2026-12-19T15:15:00+00:00",
+     "odds": 1.22,
+     "hit": null
+    },
+    {
+     "match": "Leeds United vs Fulham",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8160885309313786,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 53%, draw 28%, away 18%; Home or draw has the highest combined probability at 82%.",
+     "id": 560692,
+     "comp": "Premier League",
+     "kickoff": "2026-12-19T15:00:00+00:00",
+     "odds": 1.23,
+     "hit": null
+    }
+   ],
+   "prob": 0.4772339078291138,
+   "odds": 2.1,
+   "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-18T11:55:32.008630+00:00",
+   "hit": null,
+   "paper_stake": 0.97,
+   "paper_profit": null,
+   "paper_balance_after": null
   }
  ],
  "journey_start_date": "2026-11-16",
@@ -23164,7 +23336,7 @@
   "balance": 97.18,
   "target": 100000.0,
   "stake_fraction": 0.01,
-  "total_staked": 15.99,
+  "total_staked": 16.96,
   "settled": 16,
   "wins": 6,
   "losses": 10,
