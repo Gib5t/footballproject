@@ -33085,6 +33085,58 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 567384,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-22T18:45:00+00:00",
+   "home": "Braga",
+   "away": "Acad. Viseu",
+   "p1x2": {
+    "1": 0.4709,
+    "X": 0.2416,
+    "2": 0.2875
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4709
+    },
+    {
+     "mk": "DC",
+     "key": "12",
+     "player_id": null,
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7584
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5556
+    },
+    {
+     "mk": "BTTS",
+     "key": "Y",
+     "player_id": null,
+     "pick": "Both teams to score: Yes",
+     "p": 0.577
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2747
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -33124,7 +33176,7 @@
   "matches": 463,
   "brier": 0.6427005332613391
  },
- "updated": "2026-12-18T11:55:32.008630+00:00",
+ "updated": "2026-12-18T19:35:25.890150+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
