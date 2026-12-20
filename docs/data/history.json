@@ -32441,38 +32441,52 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.5146
+     "p": 0.5146,
+     "hit": 1
     },
     {
      "mk": "DC",
      "key": "12",
      "player_id": null,
      "pick": "Double chance: Home or away (12)",
-     "p": 0.766
+     "p": 0.766,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.5628
+     "p": 0.5628,
+     "hit": 1
     },
     {
      "mk": "BTTS",
      "key": "Y",
      "player_id": null,
      "pick": "Both teams to score: Yes",
-     "p": 0.5717
+     "p": 0.5717,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.3235
+     "p": 0.3235,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     3
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": 558487,
@@ -33727,40 +33741,40 @@
   "markets": [
    {
     "market": "1X2",
-    "n": 501,
-    "hit_rate": 0.4930139720558882,
-    "avg_prob": 0.53868622754491
+    "n": 502,
+    "hit_rate": 0.4940239043824701,
+    "avg_prob": 0.5386382470119521
    },
    {
     "market": "OU",
-    "n": 501,
-    "hit_rate": 0.5748502994011976,
-    "avg_prob": 0.6402712574850302
+    "n": 502,
+    "hit_rate": 0.5756972111553785,
+    "avg_prob": 0.6401169322709166
    },
    {
     "market": "HTFT",
-    "n": 501,
-    "hit_rate": 0.313373253493014,
-    "avg_prob": 0.33838343313373204
+    "n": 502,
+    "hit_rate": 0.31274900398406374,
+    "avg_prob": 0.3383537848605573
    },
    {
     "market": "DC",
-    "n": 453,
-    "hit_rate": 0.7593818984547461,
-    "avg_prob": 0.7975410596026494
+    "n": 454,
+    "hit_rate": 0.7599118942731278,
+    "avg_prob": 0.7974715859030842
    },
    {
     "market": "BTTS",
-    "n": 453,
-    "hit_rate": 0.5320088300220751,
-    "avg_prob": 0.608538189845475
+    "n": 454,
+    "hit_rate": 0.5330396475770925,
+    "avg_prob": 0.6084570484581502
    }
   ],
   "stats": [],
-  "matches": 501,
-  "brier": 0.6378980560079839
+  "matches": 502,
+  "brier": 0.6373317678685259
  },
- "updated": "2026-12-20T11:33:45.746759+00:00",
+ "updated": "2026-12-20T14:56:53.815859+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -35461,6 +35475,58 @@
    "odds": 2.45,
    "note": "This is the highest-probability available combination that reaches at least 2.0 model fair odds. Multi-match probabilities multiply leg estimates and assume independent outcomes, so the combined estimate is approximate\u2014not bookmaker odds or a forecast of returns. Saved before kickoff; may update until locked.",
    "updated": "2026-12-20T11:33:45.746759+00:00",
+   "hit": null,
+   "legacy": true
+  },
+  {
+   "id": "2026-12-20-1",
+   "date": "2026-12-20",
+   "number": 1,
+   "legs": [
+    {
+     "match": "Arsenal vs Man United",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.9189266850594969,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 77%, draw 15%, away 8%; Home or draw has the highest combined probability at 92%.",
+     "id": 560699,
+     "comp": "Premier League",
+     "kickoff": "2026-12-20T16:30:00+00:00",
+     "odds": 1.09,
+     "hit": null
+    },
+    {
+     "match": "PSV vs Zwolle",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8984920925304278,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 74%, draw 15%, away 10%; Home or draw has the highest combined probability at 90%.",
+     "id": 558795,
+     "comp": "Eredivisie",
+     "kickoff": "2026-12-20T19:00:00+00:00",
+     "odds": 1.11,
+     "hit": null
+    },
+    {
+     "match": "Deportivo vs Real Madrid",
+     "mk": "DC",
+     "key": "X2",
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.8610869544545672,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 14%, draw 19%, away 67%; Draw or away has the highest combined probability at 86%.",
+     "id": 564796,
+     "comp": "La Liga",
+     "kickoff": "2026-12-20T20:00:00+00:00",
+     "odds": 1.16,
+     "hit": null
+    }
+   ],
+   "prob": 0.7109550318843564,
+   "odds": 1.41,
+   "note": "The combined model probability is at least 70%. Multi-match probabilities multiply the leg estimates and assume independent outcomes; this is approximate, not bookmaker odds or a forecast of returns. Saved before kickoff; may update until locked.",
+   "updated": "2026-12-20T14:56:53.815859+00:00",
    "hit": null
   }
  ],
@@ -36143,8 +36209,8 @@
    "locked_at": "2026-11-23T17:15:15.674039+00:00",
    "hit": 0,
    "paper_stake": 1.01,
-   "paper_profit": null,
-   "paper_balance_after": null
+   "paper_profit": -1.01,
+   "paper_balance_after": 98.0
   },
   {
    "id": "2026-11-24-2",
@@ -36185,8 +36251,8 @@
    "locked_at": "2026-11-23T17:15:15.674039+00:00",
    "hit": 1,
    "paper_stake": 1.01,
-   "paper_profit": null,
-   "paper_balance_after": null
+   "paper_profit": 0.29,
+   "paper_balance_after": 98.29
   },
   {
    "id": "2026-11-24-3",
@@ -36214,8 +36280,8 @@
    "locked_at": "2026-11-23T17:15:15.674039+00:00",
    "hit": 1,
    "paper_stake": 1.01,
-   "paper_profit": null,
-   "paper_balance_after": null
+   "paper_profit": 0.18,
+   "paper_balance_after": 98.47
   },
   {
    "id": "2026-11-25-1",
@@ -36256,8 +36322,8 @@
    "locked_at": "2026-11-24T02:03:54.485397+00:00",
    "hit": 1,
    "paper_stake": 0.99,
-   "paper_profit": null,
-   "paper_balance_after": null
+   "paper_profit": 0.28,
+   "paper_balance_after": 98.75
   },
   {
    "id": "2026-11-25-2",
@@ -36298,8 +36364,8 @@
    "locked_at": "2026-11-24T02:03:54.485397+00:00",
    "hit": 0,
    "paper_stake": 0.99,
-   "paper_profit": null,
-   "paper_balance_after": null
+   "paper_profit": -0.99,
+   "paper_balance_after": 97.76
   },
   {
    "id": "2026-11-25-3",
@@ -36327,8 +36393,8 @@
    "locked_at": "2026-11-24T02:03:54.485397+00:00",
    "hit": 1,
    "paper_stake": 0.99,
-   "paper_profit": null,
-   "paper_balance_after": null
+   "paper_profit": 0.2,
+   "paper_balance_after": 97.96
   },
   {
    "id": "2026-11-24-1",
@@ -37874,6 +37940,219 @@
    "paper_stake": 1.03,
    "paper_profit": null,
    "paper_balance_after": null
+  },
+  {
+   "id": "2026-12-20-1",
+   "date": "2026-12-20",
+   "number": 1,
+   "legs": [
+    {
+     "match": "Arsenal vs Man United",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.9189266850594969,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 77%, draw 15%, away 8%; Home or draw has the highest combined probability at 92%.",
+     "id": 560699,
+     "comp": "Premier League",
+     "kickoff": "2026-12-20T16:30:00+00:00",
+     "odds": 1.09,
+     "hit": null
+    },
+    {
+     "match": "PSV vs Zwolle",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.8984920925304278,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 74%, draw 15%, away 10%; Home or draw has the highest combined probability at 90%.",
+     "id": 558795,
+     "comp": "Eredivisie",
+     "kickoff": "2026-12-20T19:00:00+00:00",
+     "odds": 1.11,
+     "hit": null
+    },
+    {
+     "match": "Deportivo vs Real Madrid",
+     "mk": "DC",
+     "key": "X2",
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.8610869544545672,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 14%, draw 19%, away 67%; Draw or away has the highest combined probability at 86%.",
+     "id": 564796,
+     "comp": "La Liga",
+     "kickoff": "2026-12-20T20:00:00+00:00",
+     "odds": 1.16,
+     "hit": null
+    }
+   ],
+   "prob": 0.7109550318843564,
+   "odds": 1.41,
+   "note": "The combined model probability is at least 70%. Multi-match probabilities multiply the leg estimates and assume independent outcomes; this is approximate, not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-20T14:56:53.815859+00:00",
+   "hit": null,
+   "paper_stake": 0.98,
+   "paper_profit": null,
+   "paper_balance_after": null
+  },
+  {
+   "id": "2026-12-20-2",
+   "date": "2026-12-20",
+   "number": 2,
+   "legs": [
+    {
+     "match": "Go Ahead vs Ajax",
+     "mk": "DC",
+     "key": "12",
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.8033530811254168,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 26%, draw 20%, away 54%; Home or away has the highest combined probability at 80%.",
+     "id": 558796,
+     "comp": "Eredivisie",
+     "kickoff": "2026-12-20T15:45:00+00:00",
+     "odds": 1.24,
+     "hit": null
+    }
+   ],
+   "prob": 0.8033530811254168,
+   "odds": 1.24,
+   "note": "The combined model probability is at least 70%. Multi-match probabilities multiply the leg estimates and assume independent outcomes; this is approximate, not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-20T14:56:53.815859+00:00",
+   "hit": null,
+   "paper_stake": 0.98,
+   "paper_profit": null,
+   "paper_balance_after": null
+  },
+  {
+   "id": "2026-12-20-3",
+   "date": "2026-12-20",
+   "number": 3,
+   "legs": [
+    {
+     "match": "Santa Clara vs Vit\u00f3ria SC",
+     "mk": "DC",
+     "key": "1X",
+     "pick": "Double chance: Home or draw (1X)",
+     "p": 0.7797421537843544,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 49%, draw 29%, away 22%; Home or draw has the highest combined probability at 78%.",
+     "id": 567389,
+     "comp": "Primeira Liga",
+     "kickoff": "2026-12-20T20:30:00+00:00",
+     "odds": 1.28,
+     "hit": null
+    }
+   ],
+   "prob": 0.7797421537843544,
+   "odds": 1.28,
+   "note": "The combined model probability is at least 70%. Multi-match probabilities multiply the leg estimates and assume independent outcomes; this is approximate, not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-20T14:56:53.815859+00:00",
+   "hit": null,
+   "paper_stake": 0.98,
+   "paper_profit": null,
+   "paper_balance_after": null
+  },
+  {
+   "id": "2026-12-21-1",
+   "date": "2026-12-21",
+   "number": 1,
+   "legs": [
+    {
+     "match": "Rio Ave vs SL Benfica",
+     "mk": "DC",
+     "key": "X2",
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.9544637829281368,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 5%, draw 8%, away 88%; Draw or away has the highest combined probability at 95%.",
+     "id": 567383,
+     "comp": "Primeira Liga",
+     "kickoff": "2026-12-21T18:45:00+00:00",
+     "odds": 1.05,
+     "hit": null
+    },
+    {
+     "match": "Chelsea vs Aston Villa",
+     "mk": "OU",
+     "key": "O",
+     "pick": "Over 2.5",
+     "p": 0.8337075506829776,
+     "why": "Combined expected goals 4.57. Probability of 3+ goals is 83%, so Over 2.5 is the likelier side.",
+     "id": 560701,
+     "comp": "Premier League",
+     "kickoff": "2026-12-21T20:00:00+00:00",
+     "odds": 1.2,
+     "hit": null
+    }
+   ],
+   "prob": 0.7957436626806262,
+   "odds": 1.26,
+   "note": "The combined model probability is at least 70%. Multi-match probabilities multiply the leg estimates and assume independent outcomes; this is approximate, not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-20T14:56:53.815859+00:00",
+   "hit": null,
+   "paper_stake": 0.98,
+   "paper_profit": null,
+   "paper_balance_after": null
+  },
+  {
+   "id": "2026-12-21-2",
+   "date": "2026-12-21",
+   "number": 2,
+   "legs": [
+    {
+     "match": "Famalic\u00e3o vs Porto",
+     "mk": "DC",
+     "key": "X2",
+     "pick": "Double chance: Draw or away (X2)",
+     "p": 0.7985805516407471,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 20%, draw 22%, away 58%; Draw or away has the highest combined probability at 80%.",
+     "id": 567387,
+     "comp": "Primeira Liga",
+     "kickoff": "2026-12-21T20:45:00+00:00",
+     "odds": 1.25,
+     "hit": null
+    }
+   ],
+   "prob": 0.7985805516407471,
+   "odds": 1.25,
+   "note": "The combined model probability is at least 70%. Multi-match probabilities multiply the leg estimates and assume independent outcomes; this is approximate, not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-20T14:56:53.815859+00:00",
+   "hit": null,
+   "paper_stake": 0.98,
+   "paper_profit": null,
+   "paper_balance_after": null
+  },
+  {
+   "id": "2026-12-21-3",
+   "date": "2026-12-21",
+   "number": 3,
+   "legs": [
+    {
+     "match": "Athletic vs Real Betis",
+     "mk": "DC",
+     "key": "12",
+     "pick": "Double chance: Home or away (12)",
+     "p": 0.7550258028903938,
+     "why": "Double chance covers two 1X2 outcomes. Model probabilities are home 43%, draw 24%, away 33%; Home or away has the highest combined probability at 76%.",
+     "id": 564788,
+     "comp": "La Liga",
+     "kickoff": "2026-12-21T20:00:00+00:00",
+     "odds": 1.32,
+     "hit": null
+    }
+   ],
+   "prob": 0.7550258028903938,
+   "odds": 1.32,
+   "note": "The combined model probability is at least 70%. Multi-match probabilities multiply the leg estimates and assume independent outcomes; this is approximate, not bookmaker odds or a forecast of returns.",
+   "locked": true,
+   "locked_at": "2026-12-20T14:56:53.815859+00:00",
+   "hit": null,
+   "paper_stake": 0.98,
+   "paper_profit": null,
+   "paper_balance_after": null
   }
  ],
  "journey_start_date": "2026-11-16",
@@ -37881,14 +38160,14 @@
  "paper_simulation": {
   "started_at": "2026-11-16T23:19:08.593948+00:00",
   "starting_balance": 100.0,
-  "balance": 102.91,
+  "balance": 97.96,
   "target": 100000.0,
   "stake_fraction": 0.01,
-  "total_staked": 21.31,
-  "settled": 19,
-  "wins": 10,
-  "losses": 9,
-  "profit": 2.91,
+  "total_staked": 29.94,
+  "settled": 24,
+  "wins": 17,
+  "losses": 7,
+  "profit": -2.04,
   "note": "Paper only. Stake is 1% of the simulated balance per qualifying Journey slip; paper returns use model fair odds, not bookmaker odds."
  }
 }
