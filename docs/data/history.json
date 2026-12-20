@@ -2179,24 +2179,36 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.768
+     "p": 0.768,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.6075
+     "p": 0.6075,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.5242
+     "p": 0.5242,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     3,
+     2
+    ],
+    "ht": [
+     2,
+     1
+    ]
+   }
   },
   {
    "id": 560701,
@@ -2445,24 +2457,36 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.4966
+     "p": 0.4966,
+     "hit": 0
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.5534
+     "p": 0.5534,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.3076
+     "p": 0.3076,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     0,
+     2
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   }
   },
   {
    "id": 558483,
@@ -2521,24 +2545,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.4174
+     "p": 0.4174,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.5109
+     "p": 0.5109,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.2384
+     "p": 0.2384,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     5
+    ],
+    "ht": [
+     0,
+     3
+    ]
+   }
   },
   {
    "id": 565893,
@@ -2597,24 +2633,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.5439
+     "p": 0.5439,
+     "hit": 0
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.7542
+     "p": 0.7542,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.3501
+     "p": 0.3501,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     0,
+     0
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   }
   },
   {
    "id": 558795,
@@ -2673,24 +2721,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.436
+     "p": 0.436,
+     "hit": 0
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.5733
+     "p": 0.5733,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.2529
+     "p": 0.2529,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   }
   },
   {
    "id": 567386,
@@ -2925,28 +2985,28 @@
   "markets": [
    {
     "market": "1X2",
-    "n": 48,
-    "hit_rate": 0.5416666666666666,
-    "avg_prob": 0.5313854166666666
+    "n": 53,
+    "hit_rate": 0.5283018867924528,
+    "avg_prob": 0.5314792452830188
    },
    {
     "market": "OU",
-    "n": 48,
-    "hit_rate": 0.6666666666666666,
-    "avg_prob": 0.6223145833333334
+    "n": 53,
+    "hit_rate": 0.6226415094339622,
+    "avg_prob": 0.6201962264150945
    },
    {
     "market": "HTFT",
-    "n": 48,
-    "hit_rate": 0.3333333333333333,
-    "avg_prob": 0.3252937500000001
+    "n": 53,
+    "hit_rate": 0.33962264150943394,
+    "avg_prob": 0.3261754716981133
    }
   ],
   "stats": [],
-  "matches": 48,
-  "brier": 0.5532995566666667
+  "matches": 53,
+  "brier": 0.5636891407547171
  },
- "updated": "2026-12-20T15:06:42.467669+00:00",
+ "updated": "2026-12-20T19:09:09.590250+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -3042,7 +3102,7 @@
      "id": 560699,
      "comp": "Premier League",
      "kickoff": "2026-12-20T16:30:00+00:00",
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Go Ahead vs Ajax",
@@ -3054,7 +3114,7 @@
      "id": 558796,
      "comp": "Eredivisie",
      "kickoff": "2026-12-20T15:45:00+00:00",
-     "hit": null
+     "hit": 0
     },
     {
      "match": "PSV vs Zwolle",
