@@ -6,21 +6,14 @@ Uses only the Python standard library. No bookmaker odds or outside predictions 
 import os, sys, json, math, time, random, re, unicodedata
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
-from zoneinfo import ZoneInfo
 from urllib.request import Request, urlopen
 from urllib.parse import quote
 
 COMPS = {"PL": "Premier League", "PD": "La Liga", "SA": "Serie A", "BL1": "Bundesliga", "FL1": "Ligue 1", "ELC": "Championship", "DED": "Eredivisie", "PPL": "Primeira Liga", "BSA": "Brazil Serie A", "CL": "Champions League", "EC": "European Championship", "WC": "World Cup"}
-TOP5_NAMES = {"Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue 1", "Champions League"}
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "data")
 XI = 0.006          # time decay per day: recent games count more
 K = 3.0             # shrinkage: pulls small samples toward league average
 TRACK_DAYS = 4      # lock track-record picks only this close to kickoff
-JOURNEY_DAYS = 30
-JOURNEY_MIN_SLIP_PROB = 0.70
-JOURNEY_MAX_SLIPS_PER_DAY = 3
-JOURNEY_MAX_LEGS = 5
-JOURNEY_TZ = ZoneInfo("Africa/Casablanca")
 BETSLIP_DAYS = 7    # keep betslips focused on the next week
 MIN_MATCHES = 20    # skip a league until enough games were played
 NM = {"1": "Home win", "X": "Draw", "2": "Away win"}
@@ -328,139 +321,6 @@ def predict(M, home, away):
     return dict(lh=lh, la=la, P=P, ov=ov, H=H, score=f"{best[0]}-{best[1]}", form=(ppg(h), ppg(a)), recent=recent,
                 att=(hatt, aatt), dfn=(hdef, adef))
 
-def _audit_bucket():
-    return dict(n=0, hits=0, top_probability=0.0, brier=0.0, log_loss=0.0,
-                baseline_brier=0.0, baseline_log_loss=0.0)
-
-def _audit_baseline(rows, keys, label):
-    counts = {k: 1.0 for k in keys}
-    for row in rows:
-        outcome = label(row)
-        if outcome in counts: counts[outcome] += 1
-    total = sum(counts.values())
-    return {k: v / total for k, v in counts.items()}
-
-def _audit_record(bucket, probs, actual, baseline):
-    if actual not in probs or not probs: return
-    total = sum(max(0.0, float(v)) for v in probs.values())
-    base_total = sum(max(0.0, float(v)) for v in baseline.values())
-    if total <= 0 or base_total <= 0: return
-    p = {k: max(0.0, float(v)) / total for k, v in probs.items()}
-    b = {k: max(0.0, float(baseline.get(k, 0.0))) / base_total for k in p}
-    keys = list(p)
-    bucket["n"] += 1
-    bucket["hits"] += int(max(p, key=p.get) == actual)
-    bucket["top_probability"] += max(p.values())
-    bucket["brier"] += sum((p[k] - (1.0 if k == actual else 0.0)) ** 2 for k in keys)
-    bucket["log_loss"] -= math.log(max(1e-12, p[actual]))
-    bucket["baseline_brier"] += sum((b[k] - (1.0 if k == actual else 0.0)) ** 2 for k in keys)
-    bucket["baseline_log_loss"] -= math.log(max(1e-12, b[actual]))
-
-def _audit_market_snapshot(bucket):
-    n = bucket["n"]
-    if not n: return None
-    brier = bucket["brier"] / n
-    baseline_brier = bucket["baseline_brier"] / n
-    return dict(n=n, top_pick_hit_rate=round(bucket["hits"] / n, 4),
-                avg_top_pick_probability=round(bucket["top_probability"] / n, 4),
-                brier=round(brier, 4), log_loss=round(bucket["log_loss"] / n, 4),
-                baseline_brier=round(baseline_brier, 4),
-                baseline_log_loss=round(bucket["baseline_log_loss"] / n, 4),
-                brier_skill=round(1 - brier / baseline_brier, 4) if baseline_brier else None)
-
-def _audit_score_bucket():
-    return dict(n=0, hits=0, modal_probability=0.0, log_loss=0.0, modes={})
-
-def _log_poisson(lam, goals):
-    return -lam + goals * math.log(lam) - math.lgamma(goals + 1)
-
-def _audit_score_record(bucket, prediction, actual):
-    predicted = tuple(int(x) for x in prediction["score"].split("-"))
-    home_goals, away_goals = actual
-    lp = _log_poisson(prediction["lh"], home_goals) + _log_poisson(prediction["la"], away_goals)
-    lm = _log_poisson(prediction["lh"], predicted[0]) + _log_poisson(prediction["la"], predicted[1])
-    bucket["n"] += 1
-    bucket["hits"] += int(predicted == tuple(actual))
-    bucket["modal_probability"] += math.exp(lm)
-    bucket["log_loss"] -= lp
-    label = f"{predicted[0]}-{predicted[1]}"
-    bucket["modes"][label] = bucket["modes"].get(label, 0) + 1
-
-def _audit_score_snapshot(bucket):
-    n = bucket["n"]
-    if not n: return None
-    mode, count = max(bucket["modes"].items(), key=lambda row: row[1])
-    return dict(n=n, top_score_hit_rate=round(bucket["hits"] / n, 4),
-                avg_modal_score_probability=round(bucket["modal_probability"] / n, 4),
-                exact_score_log_loss=round(bucket["log_loss"] / n, 4),
-                most_common_predicted_score=mode, most_common_predicted_score_count=count)
-
-def walk_forward_audit(fin_by_comp, now, demo=False):
-    overall_markets, overall_score = {}, _audit_score_bucket()
-    competition_rows, test_dates, total_test_matches = [], [], 0
-    market_keys = {
-        "1X2": ["1", "X", "2"],
-        "OU": ["O", "U"],
-        "BTTS": ["Y", "N"],
-    }
-    for comp, raw in sorted(fin_by_comp.items()):
-        finished = sorted((m for m in raw if m.get("ft") and m["date"] < now), key=lambda m: m["date"])
-        local_markets, local_score, local_tested, local_dates = {}, _audit_score_bucket(), 0, []
-        for match in finished:
-            day = match["date"].date()
-            # Exclude same-day results to keep the replay conservative and leak-free.
-            prior = [m for m in finished if m["date"].date() < day]
-            if len(prior) < MIN_MATCHES: continue
-            model = predict(fit(prior, match["date"]), match["home"], match["away"])
-            if not model: continue
-            local_tested += 1
-            local_dates.append(day.isoformat())
-            test_dates.append(day.isoformat())
-            actual_1x2 = r3(*match["ft"])
-            labels = {
-                "1X2": lambda row: r3(*row["ft"]),
-                "OU": lambda row: "O" if sum(row["ft"]) >= 3 else "U",
-                "BTTS": lambda row: "Y" if row["ft"][0] > 0 and row["ft"][1] > 0 else "N",
-            }
-            model_probs = {
-                "1X2": model["P"],
-                "OU": {"O": model["ov"], "U": 1 - model["ov"]},
-                "BTTS": {"Y": (1 - math.exp(-model["lh"])) * (1 - math.exp(-model["la"])),
-                         "N": 1 - (1 - math.exp(-model["lh"])) * (1 - math.exp(-model["la"]))},
-            }
-            for market, keys in market_keys.items():
-                base = _audit_baseline(prior, keys, labels[market])
-                actual = labels[market](match)
-                for target in (local_markets, overall_markets):
-                    _audit_record(target.setdefault(market, _audit_bucket()), model_probs[market], actual, base)
-            ht_prior = [row for row in prior if row.get("ht")]
-            if match.get("ht"):
-                ht_label = lambda row: r3(*row["ht"]) + "/" + r3(*row["ft"])
-                ht_keys = list(model["H"])
-                ht_base = _audit_baseline(ht_prior, ht_keys, ht_label)
-                ht_actual = ht_label(match)
-                for target in (local_markets, overall_markets):
-                    _audit_record(target.setdefault("HTFT", _audit_bucket()), model["H"], ht_actual, ht_base)
-            _audit_score_record(local_score, model, match["ft"])
-            _audit_score_record(overall_score, model, match["ft"])
-        total_test_matches += local_tested
-        if local_tested:
-            competition_rows.append(dict(
-                competition=comp, test_matches=local_tested,
-                period=dict(from_date=min(local_dates), to_date=max(local_dates)),
-                markets={k: value for k, bucket in local_markets.items()
-                         if (value := _audit_market_snapshot(bucket)) is not None},
-                scoreline=_audit_score_snapshot(local_score)))
-    all_market_rows = {k: value for k, bucket in overall_markets.items()
-                       if (value := _audit_market_snapshot(bucket)) is not None}
-    return dict(
-        updated=now.isoformat(), demo=demo, minimum_prior_matches=MIN_MATCHES,
-        method="Rolling-date backtest on active-season results. Each forecast uses only finished matches from earlier calendar days in the same competition; same-day results are excluded. Baseline is the competition's smoothed prior outcome rate, without team information.",
-        period=dict(from_date=min(test_dates), to_date=max(test_dates)) if test_dates else None,
-        test_matches=total_test_matches,
-        overall=dict(markets=all_market_rows, scoreline=_audit_score_snapshot(overall_score)),
-        competitions=competition_rows)
-
 def candidates(m, r):
     mt = f"{m['home']} vs {m['away']}"; P, c = r["P"], []
     k = max(P, key=P.get)
@@ -468,21 +328,9 @@ def candidates(m, r):
         f"Expected goals: {m['home']} {r['lh']:.2f}, {m['away']} {r['la']:.2f}. Venue-adjusted attack/defence (home {r['att'][0]:.2f} scored/{r['dfn'][0]:.2f} conceded; "
         f"away {r['att'][1]:.2f} scored/{r['dfn'][1]:.2f} conceded) plus recent form ({r['form'][0]:.1f} vs {r['form'][1]:.1f} pts/game last 5). "
         f"Simulated chances: {pc(P['1'])} / {pc(P['X'])} / {pc(P['2'])}.")))
-    dc = {"1X": P["1"] + P["X"], "X2": P["X"] + P["2"], "12": P["1"] + P["2"]}
-    dc_names = {"1X": "Home or draw", "X2": "Draw or away", "12": "Home or away"}
-    dk = max(dc, key=dc.get)
-    c.append(dict(match=mt, mk="DC", key=dk, pick=f"Double chance: {dc_names[dk]} ({dk})", p=dc[dk], why=(
-        f"Double chance covers two 1X2 outcomes. Model probabilities are home {pc(P['1'])}, draw {pc(P['X'])}, away {pc(P['2'])}; "
-        f"{dc_names[dk]} has the highest combined probability at {pc(dc[dk])}.")))
     o = r["ov"] >= .5
     c.append(dict(match=mt, mk="OU", key="O" if o else "U", pick="Over 2.5" if o else "Under 2.5", p=r["ov"] if o else 1 - r["ov"], why=(
         f"Combined expected goals {r['lh'] + r['la']:.2f}. Probability of 3+ goals is {pc(r['ov'])}, so {'Over' if o else 'Under'} 2.5 is the likelier side.")))
-    btts_yes = (1 - math.exp(-r["lh"])) * (1 - math.exp(-r["la"]))
-    bk = "Y" if btts_yes >= .5 else "N"
-    btts_p = btts_yes if bk == "Y" else 1 - btts_yes
-    c.append(dict(match=mt, mk="BTTS", key=bk, pick=f"Both teams to score: {'Yes' if bk == 'Y' else 'No'}", p=btts_p, why=(
-        f"Estimated goal means are {m['home']} {r['lh']:.2f} and {m['away']} {r['la']:.2f}. Under independent Poisson scoring, "
-        f"both teams scoring has probability {pc(btts_yes)}; the selected side is {'Yes' if bk == 'Y' else 'No'}.")))
     h = max(r["H"], key=r["H"].get); x, y = h.split("/")
     c.append(dict(match=mt, mk="HTFT", key=h, pick=f"HT {NM[x]} / FT {NM[y]} ({h})", p=r["H"][h], why=(
         f"Each half is simulated separately using the league's real first-half goal share. {h} is the most likely half-time/full-time pair; "
@@ -502,56 +350,21 @@ def player_candidates(m, features):
                             why=f"Recent {p['basis']}; projected around {p['minutes']} minutes per appearance across {p['appearances']} recent appearances. Lineups and availability may change."))
     return out
 
-def pack_high_confidence_slips(candidates, day, max_slips=1, start_number=1):
-    """Build slips whose joint model probability stays at or above 70%."""
-    per_match = {}
-    for source in candidates:
-        if source.get("mk") not in ("1X2", "DC", "OU", "BTTS"): continue
-        try: probability = float(source.get("p"))
-        except (TypeError, ValueError): continue
-        if not JOURNEY_MIN_SLIP_PROB <= probability <= 1: continue
-        match_id = source.get("id")
-        if match_id is None: continue
-        old = per_match.get(match_id)
-        if old is None or probability > float(old.get("p", 0)): per_match[match_id] = dict(source)
-    pool = sorted(per_match.values(), key=lambda c: (-float(c["p"]), c.get("kickoff", ""), str(c.get("id"))))
-    output = []
-    number = start_number
-    while pool and len(output) < max_slips:
-        legs = [pool.pop(0)]
-        probability = float(legs[0]["p"])
-        while pool and len(legs) < JOURNEY_MAX_LEGS:
-            next_leg = pool[0]
-            next_probability = probability * float(next_leg["p"])
-            if next_probability < JOURNEY_MIN_SLIP_PROB: break
-            legs.append(pool.pop(0)); probability = next_probability
-        if probability < JOURNEY_MIN_SLIP_PROB: continue
-        output.append(dict(
-            id=f"{day}-{number}", date=day, number=number,
-            legs=[dict(leg, odds=round(1 / float(leg["p"]), 2)) for leg in legs],
-            prob=probability, odds=round(1 / probability, 2),
-            note="The combined model probability is at least 70%. Multi-match probabilities multiply the leg estimates and assume independent outcomes; this is approximate, not bookmaker odds or a forecast of returns."))
-        number += 1
-    return output
-
 def slip(all_c, lo, hi, n, mid):
-    # Compatibility output for the old small/medium/big data fields. Keep them
-    # scoped to one fixture date and suppress any combination below the joint 70% rule.
-    if not all_c: return dict(legs=[], prob=0, odds=None)
-    dated = {}
-    for candidate in all_c:
-        value = candidate.get("kickoff")
-        if not value: continue
-        day = datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(JOURNEY_TZ).date().isoformat()
-        dated.setdefault(day, []).append(candidate)
-    if not dated: return dict(legs=[], prob=0, odds=None)
-    day = min(dated)
-    rows = pack_high_confidence_slips(dated[day], day, 1, 1)
-    if not rows: return dict(legs=[], prob=0, odds=None)
-    row = rows[0]
-    return dict(legs=row["legs"], prob=row["prob"], odds=row["odds"], note=row["note"])
+    used, out = set(), []
+    def take(arr):
+        for c in arr:
+            if len(out) >= n: break
+            if c["match"] not in used: used.add(c["match"]); out.append(c)
+    take(sorted([c for c in all_c if lo <= c["p"] < hi], key=lambda c: -c["p"]))
+    if len(out) < 2: take(sorted(all_c, key=lambda c: abs(c["p"] - mid)))
+    cp = math.prod(c["p"] for c in out) if out else 0
+    legs = [dict(c, odds=round(1 / c["p"], 2)) for c in out]
+    return dict(legs=legs, prob=cp, odds=round(1 / cp, 2) if cp else None)
 
 def daily_slip(all_c, matches, now):
+    # `matches` contains rendered prediction records, whose kickoff is stored as
+    # an ISO string. Accept normalized source records too for local/demo use.
     def kickoff(match):
         value = match.get("kickoff") or match.get("date")
         if isinstance(value, datetime): return value
@@ -559,29 +372,25 @@ def daily_slip(all_c, matches, now):
 
     upcoming = [m for m in matches if kickoff(m) > now]
     if not upcoming: return None
-    today = now.astimezone(JOURNEY_TZ).date()
-    by_day = {}
-    for match in upcoming:
-        local_day = kickoff(match).astimezone(JOURNEY_TZ).date()
-        by_day.setdefault(local_day.isoformat(), []).append(match)
-    target_day = today.isoformat() if today.isoformat() in by_day else min(by_day)
-    chosen = by_day[target_day]
-    ids = {m["id"] for m in chosen}
-    candidates = [c for c in all_c if c.get("id") in ids]
-    rows = pack_high_confidence_slips(candidates, target_day, 1, 1)
-    if not rows: return None
-    return {**rows[0], "updated": now.isoformat(),
-            "note": rows[0]["note"] + " Saved before kickoff; may update until locked."}
+    in_24h = [m for m in upcoming if kickoff(m) <= now + timedelta(hours=24)]
+    first_day = min(kickoff(m) for m in upcoming).date()
+    chosen = in_24h or [m for m in upcoming if kickoff(m).date() == first_day]
+    ids = {m["id"] for m in chosen}; per_match = {}
+    for c in all_c:
+        if c.get("id") not in ids or c.get("mk") not in ("1X2", "OU"): continue
+        old = per_match.get(c["id"])
+        if old is None or c["p"] > old["p"]: per_match[c["id"]] = c
+    picks = sorted(per_match.values(), key=lambda c: -c["p"])[:3]
+    if not picks: return None
+    prob = math.prod(c["p"] for c in picks)
+    return dict(date=min(kickoff(m) for m in chosen).date().isoformat(), updated=now.isoformat(), legs=picks,
+                prob=prob, odds=round(1 / prob, 2), note="Each leg is a model estimate. Combined probability assumes separate match outcomes and is approximate.")
 
 # ---------- track record ----------
 def evaluate(pk, res):
     ft, ht = res["ft"], res.get("ht")
     if pk["mk"] == "1X2": return int(pk["key"] == r3(*ft))
     if pk["mk"] == "OU": return int(pk["key"] == ("O" if sum(ft) > 2.5 else "U"))
-    if pk["mk"] == "DC":
-        result = r3(*ft); covered = {"1X": ("1", "X"), "X2": ("X", "2"), "12": ("1", "2")}
-        return int(result in covered.get(pk["key"], ()))
-    if pk["mk"] == "BTTS": return int(pk["key"] == ("Y" if ft[0] > 0 and ft[1] > 0 else "N"))
     if pk["mk"] == "HTFT": return None if not ht else int(pk["key"] == r3(*ht) + "/" + r3(*ft))
     if pk["mk"] in ("SCORER", "ASSIST"):
         if "players" not in res: return None
@@ -608,177 +417,14 @@ def summarize(items):
     stats = [dict(market=s["market"], n=s["n"], mae=s["absolute_error"] / s["n"]) for s in errors.values()]
     return dict(markets=rows, stats=stats, matches=n, brier=br / n if n else None)
 
-def journey_candidates(matches, now, existing=None):
-    """Build current-day and next-day slips; never preselect the whole 30-day window."""
-    today = now.astimezone(JOURNEY_TZ).date()
-    allowed_days = {today.isoformat(), (today + timedelta(days=1)).isoformat()}
-    existing = [row for row in (existing or []) if float(row.get("prob", 0) or 0) >= JOURNEY_MIN_SLIP_PROB]
-    used_by_day, counts_by_day, max_num_by_day = {}, {}, {}
-    for row in existing:
-        day = row.get("date")
-        if not day or not row.get("legs"): continue
-        counts_by_day[day] = counts_by_day.get(day, 0) + 1
-        max_num_by_day[day] = max(max_num_by_day.get(day, 0), int(row.get("number", 0) or 0))
-        used_by_day.setdefault(day, set()).update(leg.get("id") for leg in row["legs"] if leg.get("id") is not None)
-
-    grouped = {}
-    for match in matches:
-        value = match.get("kickoff")
-        if not value or not match.get("id"): continue
-        when = datetime.fromisoformat(value.replace("Z", "+00:00")).astimezone(timezone.utc)
-        if when <= now: continue
-        day = when.astimezone(JOURNEY_TZ).date().isoformat()
-        if day not in allowed_days or match["id"] in used_by_day.get(day, set()): continue
-        picks = grouped.setdefault(day, [])
-        picks.extend(dict(source, id=match["id"], comp=match.get("comp"), kickoff=value,
-                          match=source.get("match") or f"{match.get('home', '')} vs {match.get('away', '')}")
-                     for source in match.get("picks", []))
-
-    output = []
-    for day, picks in sorted(grouped.items()):
-        already = counts_by_day.get(day, 0)
-        available = max(0, JOURNEY_MAX_SLIPS_PER_DAY - already)
-        if not available: continue
-        output.extend(pack_high_confidence_slips(picks, day, available, max_num_by_day.get(day, 0) + 1))
-    return output
-
-def update_journey(matches, history, finished, now):
-    records = history.setdefault("journey_slips", [])
-    today = now.astimezone(JOURNEY_TZ).date().isoformat()
-    history.setdefault("journey_start_date", today)
-    history.setdefault("paper_started_at", now.isoformat())
-    paper_started_at = history["paper_started_at"]
-    for candidate in journey_candidates(matches, now, records):
-        kicks = [datetime.fromisoformat(leg["kickoff"].replace("Z", "+00:00")).astimezone(timezone.utc)
-                 for leg in candidate["legs"]]
-        if not kicks or min(kicks) > now + timedelta(days=TRACK_DAYS): continue
-        records.append({**candidate, "locked": True, "locked_at": now.isoformat(),
-                        "legs": [dict(leg, hit=None) for leg in candidate["legs"]], "hit": None})
-    for journey in records:
-        for leg in journey.get("legs", []):
-            result = finished.get(leg.get("id"))
-            if result and leg.get("hit") is None:
-                leg["hit"] = evaluate(leg, {"ft": list(result["ft"]), "ht": list(result["ht"]) if result.get("ht") else None})
-        hits = [leg.get("hit") for leg in journey.get("legs", [])]
-        journey["hit"] = 0 if 0 in hits else 1 if hits and all(isinstance(x, int) for x in hits) else None
-
-    # Public paper simulation: 1% of the virtual balance per qualifying Journey slip.
-    # Returns use model fair odds (1 / combined probability), not bookmaker prices.
-    balance = 100.0
-    staked = 0.0
-    settled = wins = losses = 0
-    qualifying = sorted(
-        (row for row in records if not row.get("legacy")
-         and row.get("locked_at", "") >= paper_started_at
-         and float(row.get("prob", 0) or 0) >= JOURNEY_MIN_SLIP_PROB),
-        key=lambda row: (row.get("date", ""), int(row.get("number", 0) or 0)))
-    for row in qualifying:
-        try:
-            stake = float(row.get("paper_stake"))
-            if stake < 0: raise ValueError("negative")
-        except (TypeError, ValueError):
-            stake = round(balance * 0.01, 2)
-            row["paper_stake"] = stake
-        staked += stake
-        if row.get("hit") in (0, 1):
-            odds = float(row.get("odds") or (1 / max(float(row.get("prob", 1)), 0.0001)))
-            profit = round(stake * (odds - 1), 2) if row["hit"] == 1 else -stake
-            balance = round(balance + profit, 2)
-            row["paper_profit"] = profit
-            row["paper_balance_after"] = balance
-            settled += 1
-            wins += int(row["hit"] == 1)
-            losses += int(row["hit"] == 0)
-        else:
-            row["paper_profit"] = None
-            row["paper_balance_after"] = None
-    history["paper_simulation"] = dict(
-        started_at=paper_started_at, starting_balance=100.0, balance=round(balance, 2), target=100000.0,
-        stake_fraction=0.01, total_staked=round(staked, 2), settled=settled,
-        wins=wins, losses=losses, profit=round(balance - 100.0, 2),
-        note="Paper only. Stake is 1% of the simulated balance per qualifying Journey slip; paper returns use model fair odds, not bookmaker odds.")
-    tomorrow = (now.astimezone(JOURNEY_TZ).date() + timedelta(days=1)).isoformat()
-    visible = [row for row in records if row.get("date") in (today, tomorrow)
-               and float(row.get("prob", 0) or 0) >= JOURNEY_MIN_SLIP_PROB]
-    previews = journey_candidates(matches, now, records)
-    by_id = {row.get("id") or f"{row.get('date')}-{row.get('number')}": row for row in visible}
-    by_id.update({row.get("id") or f"{row.get('date')}-{row.get('number')}": row for row in previews})
-    return sorted(by_id.values(), key=lambda row: (row.get("date", ""), int(row.get("number", 0) or 0)))
-def write_top5_site(matches, all_c, hist, finished, notes, now, demo=False):
-    # Keep the Top 5 + Champions League site independent while reusing the same fetched data.
-    if demo: return
-    names = TOP5_NAMES
-    top_matches = [m for m in matches if m.get("comp") in names]
-    top_candidates = [c for c in all_c if c.get("comp") in names]
-    top_slip = daily_slip(top_candidates, top_matches, now)
-    out_dir = os.path.join(os.path.dirname(OUT), "top-five", "data")
-    os.makedirs(out_dir, exist_ok=True)
-    history_path = os.path.join(out_dir, "history.json")
-    saved = json.load(open(history_path)) if os.path.exists(history_path) else {"items": [], "daily_slips": []}
-    saved.setdefault("items", [])
-    saved.setdefault("daily_slips", [])
-    saved.setdefault("journey_slips", [])
-    saved["items"] = [it for it in saved["items"] if it.get("comp") in names]
-    saved["daily_slips"] = [day for day in saved["daily_slips"]
-                            if day.get("legs") and all(leg.get("comp") in names for leg in day["legs"])]
-    saved["journey_slips"] = [day for day in saved["journey_slips"]
-                              if day.get("legs") and all(leg.get("comp") in names for leg in day["legs"])]
-
-    items_by_id = {it["id"]: it for it in saved["items"]}
-    items_by_id.update({it["id"]: it for it in hist.get("items", []) if it.get("comp") in names})
-    if top_slip:
-        for old in saved["daily_slips"]:
-            if old.get("date") == top_slip["date"] and float(old.get("prob", 0) or 0) < JOURNEY_MIN_SLIP_PROB:
-                old["legacy"] = True
-        existing = next((x for x in saved["daily_slips"] if x.get("date") == top_slip["date"]
-                         and not x.get("legacy") and float(x.get("prob", 0) or 0) >= JOURNEY_MIN_SLIP_PROB), None)
-        if existing is None:
-            existing = {**top_slip, "legs": [dict(c, hit=None) for c in top_slip["legs"]], "hit": None}
-            saved["daily_slips"].append(existing)
-        top_slip = existing
-
-    journey_display = update_journey(top_matches, saved, finished, now)
-    for daily in saved["daily_slips"]:
-        for leg in daily.get("legs", []):
-            result = finished.get(leg.get("id"))
-            if result and leg.get("hit") is None:
-                leg["hit"] = evaluate(leg, {"ft": list(result["ft"]), "ht": list(result["ht"]) if result.get("ht") else None})
-        hits = [leg.get("hit") for leg in daily.get("legs", [])]
-        daily["hit"] = int(all(x == 1 for x in hits)) if hits and all(isinstance(x, int) for x in hits) else None
-
-    top_items = sorted(items_by_id.values(), key=lambda it: it.get("kickoff", ""))
-    top_hist = dict(items=top_items, summary=summarize(top_items), updated=now.isoformat(),
-                    daily_slips=saved["daily_slips"], journey_slips=saved["journey_slips"],
-                    journey_start_date=saved.get("journey_start_date"), paper_started_at=saved.get("paper_started_at"),
-                    paper_simulation=saved.get("paper_simulation"))
-    json.dump(top_hist, open(history_path, "w"), indent=1)
-
-    if top_slip is None:
-        today = now.astimezone(JOURNEY_TZ).date().isoformat()
-        top_slip = next((row for row in journey_display if row.get("date") == today and row.get("locked")), None)
-    top_pred = dict(
-        updated=now.isoformat(),
-        notes=[n for n in notes if any(n.startswith(name + ":") for name in names)],
-        matches=top_matches,
-        demo=False,
-        slip_of_day=top_slip,
-        slips=dict(small=slip(top_candidates, .62, 1.01, 3, .7),
-                   medium=slip(top_candidates, .48, .62, 4, .55),
-                   big=slip(top_candidates, .2, .48, 5, .38)),
-        journey=dict(starting_dh=100, target_dh=100000, days=JOURNEY_DAYS,
-                     min_slip_probability=JOURNEY_MIN_SLIP_PROB, max_slips_per_day=JOURNEY_MAX_SLIPS_PER_DAY,
-                     timezone="Africa/Casablanca", previews=journey_display, start_date=saved.get("journey_start_date"), paper=saved.get("paper_simulation"),
-                     note="Only today and tomorrow are shown; each date is recomputed from the latest model update."))
-    json.dump(top_pred, open(os.path.join(out_dir, "predictions.json"), "w"), indent=1, default=str)
-
 def main():
     dm = "--demo" in sys.argv; key = os.environ.get("FOOTBALL_DATA_KEY", "")
     if not dm and not key: sys.exit("Set FOOTBALL_DATA_KEY (free key from football-data.org)")
     now = datetime.now(timezone.utc); os.makedirs(OUT, exist_ok=True)
     hp = os.path.join(OUT, "history.json")
     hist = json.load(open(hp)) if os.path.exists(hp) else {"items": []}
-    hist.setdefault("items", []); hist.setdefault("daily_slips", []); hist.setdefault("journey_slips", [])
-    known = {i["id"] for i in hist["items"]}; finished = {}; matches = []; all_c = []; notes = []; audit_inputs = {}
+    hist.setdefault("items", []); hist.setdefault("daily_slips", [])
+    known = {i["id"] for i in hist["items"]}; finished = {}; matches = []; all_c = []; notes = []
     # Optional player and match-stat predictions are disabled until provider access works.
     pitch_key = ""
     pitch_data = dict(details={}, schedules={}, notes=[])
@@ -789,7 +435,6 @@ def main():
             notes.append(f"{name}: fetch failed ({e})"); continue
         if not dm: time.sleep(7)  # free API limit: 10 requests/minute
         fin = [m for m in ms if m["status"] == "FINISHED" and m["ft"]]
-        audit_inputs[name] = fin
         for m in fin: finished[m["id"]] = m
         # The competition endpoint returns the active season's schedule. Show
         # every future fixture, but only lock a track-record pick close to kickoff.
@@ -806,7 +451,7 @@ def main():
             extra, pitch_match = (None, None) if dm or not pitch_key else fixture_features(model_match, name, pitch_data["schedules"], pitch_data["details"])
             if extra: cs.extend(player_candidates(m, extra))
             for c in cs: c.update(id=m["id"], comp=name, kickoff=m["date"].isoformat())
-            if m["date"] <= now + timedelta(days=BETSLIP_DAYS): all_c += [c for c in cs if c["mk"] in ("1X2", "OU", "HTFT", "DC", "BTTS")]
+            if m["date"] <= now + timedelta(days=BETSLIP_DAYS): all_c += [c for c in cs if c["mk"] in ("1X2", "OU", "HTFT")]
             ent = dict(id=m["id"], comp=name, status=m["status"], kickoff=m["date"].isoformat(), home=m["home"], away=m["away"],
                        xg=[round(r["lh"], 2), round(r["la"], 2)], p1x2={k: round(v, 4) for k, v in r["P"].items()},
                        over25=round(r["ov"], 4), score=r["score"], recent=r["recent"],
@@ -835,10 +480,7 @@ def main():
             if value is not None: pk["hit"] = value
     slip_now = None if dm else daily_slip(all_c, matches, now)
     if slip_now:
-        old = next((x for x in hist["daily_slips"] if x.get("date") == slip_now["date"] and not x.get("legacy")), None)
-        if old and float(old.get("prob", 0) or 0) < JOURNEY_MIN_SLIP_PROB:
-            old["legacy"] = True
-            old = None
+        old = next((x for x in hist["daily_slips"] if x.get("date") == slip_now["date"]), None)
         if old is None:
             locked = {**slip_now, "legs": [dict(c, hit=None) for c in slip_now["legs"]], "hit": None}
             hist["daily_slips"].append(locked)
@@ -850,22 +492,11 @@ def main():
             if f and leg.get("hit") is None: leg["hit"] = evaluate(leg, {"ft": list(f["ft"]), "ht": list(f["ht"]) if f.get("ht") else None})
         hits = [leg.get("hit") for leg in daily.get("legs", [])]
         daily["hit"] = int(all(x == 1 for x in hits)) if hits and all(isinstance(x, int) for x in hits) else None
-    journey_display = [] if dm else update_journey(matches, hist, finished, now)
-    if slip_now is None and not dm:
-        today = now.astimezone(JOURNEY_TZ).date().isoformat()
-        slip_now = next((row for row in journey_display if row.get("date") == today and row.get("locked")), None)
-    audit = walk_forward_audit(audit_inputs, now, dm)
-    json.dump(audit, open(os.path.join(OUT, "audit.json"), "w"), indent=1)
     hist["summary"] = summarize(hist["items"]); hist["updated"] = now.isoformat()
     json.dump(hist, open(hp, "w"), indent=1)
     pred = dict(updated=now.isoformat(), notes=notes, matches=matches, demo=dm, slip_of_day=slip_now,
-                slips=dict(small=slip(all_c, .62, 1.01, 3, .7), medium=slip(all_c, .48, .62, 4, .55), big=slip(all_c, .2, .48, 5, .38)),
-                journey=dict(starting_dh=100, target_dh=100000, days=JOURNEY_DAYS,
-                             min_slip_probability=JOURNEY_MIN_SLIP_PROB, max_slips_per_day=JOURNEY_MAX_SLIPS_PER_DAY,
-                             timezone="Africa/Casablanca", previews=journey_display, start_date=hist.get("journey_start_date"), paper=hist.get("paper_simulation"),
-                             note="Only today and tomorrow are shown; each date is recomputed from the latest model update."))
+                slips=dict(small=slip(all_c, .62, 1.01, 3, .7), medium=slip(all_c, .48, .62, 4, .55), big=slip(all_c, .2, .48, 5, .38)))
     json.dump(pred, open(os.path.join(OUT, "predictions.json"), "w"), indent=1, default=str)
-    write_top5_site(matches, all_c, hist, finished, notes, now, dm)
     print(f"{len(matches)} matches predicted; {hist['summary']['matches']} resolved in track record; notes: {notes}")
 
 if __name__ == "__main__":
