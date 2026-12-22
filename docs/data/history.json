@@ -3079,24 +3079,36 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.4714
+     "p": 0.4714,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.5567
+     "p": 0.5567,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.2759
+     "p": 0.2759,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     3,
+     2
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": 567385,
@@ -3249,34 +3261,642 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 560705,
+   "comp": "Premier League",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Everton",
+   "away": "Sunderland",
+   "p1x2": {
+    "1": 0.5101,
+    "X": 0.2505,
+    "2": 0.2394
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.5101
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5177
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.3079
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560708,
+   "comp": "Premier League",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Fulham",
+   "away": "Brighton Hove",
+   "p1x2": {
+    "1": 0.228,
+    "X": 0.2766,
+    "2": 0.4953
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.4953
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.6194
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2915
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560709,
+   "comp": "Premier League",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Tottenham",
+   "away": "Bournemouth",
+   "p1x2": {
+    "1": 0.499,
+    "X": 0.2326,
+    "2": 0.2683
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.499
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5832
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.3057
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560711,
+   "comp": "Premier League",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Ipswich Town",
+   "away": "Brentford",
+   "p1x2": {
+    "1": 0.168,
+    "X": 0.2062,
+    "2": 0.6259
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.6259
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5767
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.401
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560710,
+   "comp": "Premier League",
+   "kickoff": "2026-12-26T17:30:00+00:00",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "p1x2": {
+    "1": 0.4484,
+    "X": 0.2705,
+    "2": 0.2811
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4484
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5662
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2624
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560707,
+   "comp": "Premier League",
+   "kickoff": "2026-12-26T20:00:00+00:00",
+   "home": "Newcastle",
+   "away": "Man City",
+   "p1x2": {
+    "1": 0.2942,
+    "X": 0.2433,
+    "2": 0.4625
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.4625
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5519
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2782
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562027,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "p1x2": {
+    "1": 0.5271,
+    "X": 0.2361,
+    "2": 0.2367
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.5271
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.539
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.333
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562028,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Blackburn",
+   "away": "Birmingham",
+   "p1x2": {
+    "1": 0.3088,
+    "X": 0.3025,
+    "2": 0.3887
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.3887
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.6625
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.226
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562029,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "West Ham",
+   "away": "Norwich",
+   "p1x2": {
+    "1": 0.3279,
+    "X": 0.215,
+    "2": 0.4571
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.4571
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.7064
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2893
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562030,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Wolverhampton",
+   "away": "Swansea",
+   "p1x2": {
+    "1": 0.6198,
+    "X": 0.1962,
+    "2": 0.184
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.6198
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.6528
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.4119
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562031,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "QPR",
+   "away": "Bristol City",
+   "p1x2": {
+    "1": 0.6159,
+    "X": 0.2214,
+    "2": 0.1627
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.6159
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5025
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.3991
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562032,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Stoke",
+   "away": "Wrexham",
+   "p1x2": {
+    "1": 0.5415,
+    "X": 0.3024,
+    "2": 0.1561
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.5415
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.7413
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.3258
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562033,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Cardiff",
+   "away": "Millwall",
+   "p1x2": {
+    "1": 0.6352,
+    "X": 0.1701,
+    "2": 0.1947
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.6352
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.8019
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.4339
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562034,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Lincoln City",
+   "away": "West Brom",
+   "p1x2": {
+    "1": 0.1859,
+    "X": 0.2222,
+    "2": 0.5919
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.5919
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5361
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.3824
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562035,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Preston NE",
+   "away": "Derby County",
+   "p1x2": {
+    "1": 0.375,
+    "X": 0.2836,
+    "2": 0.3415
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.375
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5964
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2197
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 562036,
+   "comp": "Championship",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "home": "Charlton",
+   "away": "Southampton",
+   "p1x2": {
+    "1": 0.5374,
+    "X": 0.2526,
+    "2": 0.21
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.5374
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5539
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.3354
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
   "markets": [
    {
     "market": "1X2",
-    "n": 66,
-    "hit_rate": 0.5757575757575758,
-    "avg_prob": 0.5310833333333332
+    "n": 67,
+    "hit_rate": 0.582089552238806,
+    "avg_prob": 0.5301925373134329
    },
    {
     "market": "OU",
-    "n": 66,
-    "hit_rate": 0.6363636363636364,
-    "avg_prob": 0.6262530303030306
+    "n": 67,
+    "hit_rate": 0.6417910447761194,
+    "avg_prob": 0.6252149253731346
    },
    {
     "market": "HTFT",
-    "n": 66,
-    "hit_rate": 0.3484848484848485,
-    "avg_prob": 0.3279151515151516
+    "n": 67,
+    "hit_rate": 0.3582089552238806,
+    "avg_prob": 0.3271388059701493
    }
   ],
   "stats": [],
-  "matches": 66,
-  "brier": 0.5455259522727273
+  "matches": 67,
+  "brier": 0.5436551908955223
  },
- "updated": "2026-12-22T13:25:03.896957+00:00",
+ "updated": "2026-12-22T20:44:07.665185+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -3476,7 +4096,7 @@
      "id": 567384,
      "comp": "Primeira Liga",
      "kickoff": "2026-12-22T18:45:00+00:00",
-     "hit": null
+     "hit": 1
     }
    ],
    "prob": 0.43753236637469906,
