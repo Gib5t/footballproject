@@ -3881,6 +3881,158 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 560706,
+   "comp": "Premier League",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "p1x2": {
+    "1": 0.3213,
+    "X": 0.2033,
+    "2": 0.4754
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.4754
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.7627
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2979
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560703,
+   "comp": "Premier League",
+   "kickoff": "2026-12-27T16:30:00+00:00",
+   "home": "Man United",
+   "away": "Nottingham",
+   "p1x2": {
+    "1": 0.3861,
+    "X": 0.2207,
+    "2": 0.3932
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.3932
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.69
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2367
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560704,
+   "comp": "Premier League",
+   "kickoff": "2026-12-27T19:00:00+00:00",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "p1x2": {
+    "1": 0.2334,
+    "X": 0.2293,
+    "2": 0.5373
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.5373
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5658
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.3325
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 567395,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-27T15:30:00+00:00",
+   "home": "Santa Clara",
+   "away": "Amadora",
+   "p1x2": {
+    "1": 0.4647,
+    "X": 0.233,
+    "2": 0.3023
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4647
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.6041
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2729
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -3908,7 +4060,7 @@
   "matches": 68,
   "brier": 0.5366670283823529
  },
- "updated": "2026-12-23T13:01:37.882728+00:00",
+ "updated": "2026-12-23T20:29:17.107204+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
