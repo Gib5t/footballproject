@@ -4033,6 +4033,82 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 567399,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-28T18:00:00+00:00",
+   "home": "Mar\u00edtimo",
+   "away": "Braga",
+   "p1x2": {
+    "1": 0.2366,
+    "X": 0.259,
+    "2": 0.5044
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.5044
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.5526
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.2907
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 567398,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-28T18:45:00+00:00",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "p1x2": {
+    "1": 0.3768,
+    "X": 0.3022,
+    "2": 0.3211
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.3768
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.6596
+    },
+    {
+     "mk": "HTFT",
+     "key": "X/X",
+     "player_id": null,
+     "pick": "HT Draw / FT Draw (X/X)",
+     "p": 0.2117
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -4060,7 +4136,7 @@
   "matches": 68,
   "brier": 0.5366670283823529
  },
- "updated": "2026-12-24T13:09:44.999669+00:00",
+ "updated": "2026-12-24T20:30:31.090635+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
