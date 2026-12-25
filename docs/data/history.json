@@ -4109,6 +4109,44 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 567394,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-28T20:45:00+00:00",
+   "home": "Porto",
+   "away": "CD Nacional",
+   "p1x2": {
+    "1": 0.6742,
+    "X": 0.1927,
+    "2": 0.1331
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.6742
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5658
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.4249
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -4136,7 +4174,7 @@
   "matches": 68,
   "brier": 0.5366670283823529
  },
- "updated": "2026-12-24T20:30:31.090635+00:00",
+ "updated": "2026-12-25T12:59:03.182975+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
