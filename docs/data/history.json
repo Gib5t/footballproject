@@ -4755,6 +4755,44 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 567397,
+   "comp": "Primeira Liga",
+   "kickoff": "2026-12-29T20:45:00+00:00",
+   "home": "SL Benfica",
+   "away": "Sporting CP",
+   "p1x2": {
+    "1": 0.4188,
+    "X": 0.2362,
+    "2": 0.345
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4188
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.606
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2421
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -4782,7 +4820,7 @@
   "matches": 68,
   "brier": 0.5366670283823529
  },
- "updated": "2026-12-25T20:27:17.123730+00:00",
+ "updated": "2026-12-26T12:21:22.117721+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
