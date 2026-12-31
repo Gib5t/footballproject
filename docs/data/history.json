@@ -5329,24 +5329,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.5988
+     "p": 0.5988,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.5545
+     "p": 0.5545,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.3736
+     "p": 0.3736,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     2
+    ],
+    "ht": [
+     1,
+     2
+    ]
+   }
   },
   {
    "id": 560713,
@@ -5367,24 +5379,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.6038
+     "p": 0.6038,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.6059
+     "p": 0.6059,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.3884
+     "p": 0.3884,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     3
+    ],
+    "ht": [
+     1,
+     2
+    ]
+   }
   },
   {
    "id": 560715,
@@ -5405,24 +5429,36 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.4021
+     "p": 0.4021,
+     "hit": 0
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.5044
+     "p": 0.5044,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.2363
+     "p": 0.2363,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     2,
+     2
+    ],
+    "ht": [
+     2,
+     0
+    ]
+   }
   },
   {
    "id": 560717,
@@ -5443,24 +5479,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.4291
+     "p": 0.4291,
+     "hit": 0
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.6552
+     "p": 0.6552,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.2618
+     "p": 0.2618,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     2,
+     0
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": 560721,
@@ -5481,24 +5529,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.428
+     "p": 0.428,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.7325
+     "p": 0.7325,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.2644
+     "p": 0.2644,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     0,
+     2
+    ],
+    "ht": [
+     0,
+     0
+    ]
+   }
   },
   {
    "id": 560714,
@@ -5519,24 +5579,36 @@
      "key": "1",
      "player_id": null,
      "pick": "Home win (1)",
-     "p": 0.3923
+     "p": 0.3923,
+     "hit": 0
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.5
+     "p": 0.5,
+     "hit": 0
     },
     {
      "mk": "HTFT",
      "key": "1/1",
      "player_id": null,
      "pick": "HT Home win / FT Home win (1/1)",
-     "p": 0.23
+     "p": 0.23,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     2,
+     5
+    ],
+    "ht": [
+     2,
+     1
+    ]
+   }
   },
   {
    "id": 560718,
@@ -5557,24 +5629,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.4647
+     "p": 0.4647,
+     "hit": 1
     },
     {
      "mk": "OU",
      "key": "O",
      "player_id": null,
      "pick": "Over 2.5",
-     "p": 0.5684
+     "p": 0.5684,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.2828
+     "p": 0.2828,
+     "hit": 1
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     0,
+     4
+    ],
+    "ht": [
+     0,
+     1
+    ]
+   }
   },
   {
    "id": 567400,
@@ -5595,24 +5679,36 @@
      "key": "2",
      "player_id": null,
      "pick": "Away win (2)",
-     "p": 0.4103
+     "p": 0.4103,
+     "hit": 0
     },
     {
      "mk": "OU",
      "key": "U",
      "player_id": null,
      "pick": "Under 2.5",
-     "p": 0.5952
+     "p": 0.5952,
+     "hit": 1
     },
     {
      "mk": "HTFT",
      "key": "2/2",
      "player_id": null,
      "pick": "HT Away win / FT Away win (2/2)",
-     "p": 0.2265
+     "p": 0.2265,
+     "hit": 0
     }
    ],
-   "result": null
+   "result": {
+    "ft": [
+     1,
+     1
+    ],
+    "ht": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": 562059,
@@ -7633,28 +7729,28 @@
   "markets": [
    {
     "market": "1X2",
-    "n": 111,
-    "hit_rate": 0.5225225225225225,
-    "avg_prob": 0.5206450450450452
+    "n": 119,
+    "hit_rate": 0.5210084033613446,
+    "avg_prob": 0.5169806722689075
    },
    {
     "market": "OU",
-    "n": 111,
-    "hit_rate": 0.6036036036036037,
-    "avg_prob": 0.6203990990990992
+    "n": 119,
+    "hit_rate": 0.5882352941176471,
+    "avg_prob": 0.6183226890756305
    },
    {
     "market": "HTFT",
-    "n": 111,
-    "hit_rate": 0.3333333333333333,
-    "avg_prob": 0.3225297297297299
+    "n": 119,
+    "hit_rate": 0.33613445378151263,
+    "avg_prob": 0.3198705882352943
    }
   ],
   "stats": [],
-  "matches": 111,
-  "brier": 0.6012375597297297
+  "matches": 119,
+  "brier": 0.5971770421008403
  },
- "updated": "2026-12-30T21:08:00.593915+00:00",
+ "updated": "2026-12-31T13:50:28.706956+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -8048,7 +8144,7 @@
      "id": 560721,
      "comp": "Premier League",
      "kickoff": "2026-12-30T19:30:00+00:00",
-     "hit": null
+     "hit": 0
     },
     {
      "match": "Coventry City vs Brentford",
@@ -8060,7 +8156,7 @@
      "id": 560713,
      "comp": "Premier League",
      "kickoff": "2026-12-30T19:30:00+00:00",
-     "hit": null
+     "hit": 1
     },
     {
      "match": "Man United vs Sunderland",
@@ -8072,13 +8168,13 @@
      "id": 560717,
      "comp": "Premier League",
      "kickoff": "2026-12-30T19:30:00+00:00",
-     "hit": null
+     "hit": 0
     }
    ],
    "prob": 0.27788024066926453,
    "odds": 3.6,
    "note": "Each leg is a model estimate. Combined probability assumes separate match outcomes and is approximate.",
-   "hit": null
+   "hit": 0
   },
   {
    "date": "2027-01-01",
