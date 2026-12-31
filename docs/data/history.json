@@ -7723,6 +7723,82 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 564803,
+   "comp": "La Liga",
+   "kickoff": "2027-01-04T20:00:00+00:00",
+   "home": "Real Betis",
+   "away": "Alav\u00e9s",
+   "p1x2": {
+    "1": 0.4907,
+    "X": 0.232,
+    "2": 0.2773
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4907
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.593
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2971
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 567348,
+   "comp": "Primeira Liga",
+   "kickoff": "2027-01-04T20:15:00+00:00",
+   "home": "Estoril Praia",
+   "away": "Mar\u00edtimo",
+   "p1x2": {
+    "1": 0.4678,
+    "X": 0.2706,
+    "2": 0.2616
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4678
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.577
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2676
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -7750,7 +7826,7 @@
   "matches": 119,
   "brier": 0.5971770421008403
  },
- "updated": "2026-12-31T13:50:28.706956+00:00",
+ "updated": "2026-12-31T21:15:18.788228+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
