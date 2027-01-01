@@ -7799,6 +7799,310 @@
     }
    ],
    "result": null
+  },
+  {
+   "id": 560732,
+   "comp": "Premier League",
+   "kickoff": "2027-01-05T19:30:00+00:00",
+   "home": "Arsenal",
+   "away": "Brentford",
+   "p1x2": {
+    "1": 0.4272,
+    "X": 0.247,
+    "2": 0.3258
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4272
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.549
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2562
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560735,
+   "comp": "Premier League",
+   "kickoff": "2027-01-05T19:30:00+00:00",
+   "home": "Brighton Hove",
+   "away": "Bournemouth",
+   "p1x2": {
+    "1": 0.7387,
+    "X": 0.1614,
+    "2": 0.0999
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.7387
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.6213
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.5043
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560736,
+   "comp": "Premier League",
+   "kickoff": "2027-01-05T19:30:00+00:00",
+   "home": "Nottingham",
+   "away": "Hull City",
+   "p1x2": {
+    "1": 0.3858,
+    "X": 0.2913,
+    "2": 0.3229
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.3858
+    },
+    {
+     "mk": "OU",
+     "key": "U",
+     "player_id": null,
+     "pick": "Under 2.5",
+     "p": 0.6251
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2208
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560738,
+   "comp": "Premier League",
+   "kickoff": "2027-01-05T19:30:00+00:00",
+   "home": "Everton",
+   "away": "Aston Villa",
+   "p1x2": {
+    "1": 0.2104,
+    "X": 0.2182,
+    "2": 0.5714
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.5714
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5887
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.3628
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 560739,
+   "comp": "Premier League",
+   "kickoff": "2027-01-05T20:15:00+00:00",
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "p1x2": {
+    "1": 0.2148,
+    "X": 0.2349,
+    "2": 0.5503
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.5503
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5207
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.3428
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 558461,
+   "comp": "Serie A",
+   "kickoff": "2027-01-05T17:30:00+00:00",
+   "home": "Genoa",
+   "away": "Monza",
+   "p1x2": {
+    "1": 0.4071,
+    "X": 0.2383,
+    "2": 0.3546
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.4071
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5975
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.2473
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 558462,
+   "comp": "Serie A",
+   "kickoff": "2027-01-05T17:30:00+00:00",
+   "home": "Venezia FC",
+   "away": "Roma",
+   "p1x2": {
+    "1": 0.1704,
+    "X": 0.2076,
+    "2": 0.6219
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "2",
+     "player_id": null,
+     "pick": "Away win (2)",
+     "p": 0.6219
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.5746
+    },
+    {
+     "mk": "HTFT",
+     "key": "2/2",
+     "player_id": null,
+     "pick": "HT Away win / FT Away win (2/2)",
+     "p": 0.4058
+    }
+   ],
+   "result": null
+  },
+  {
+   "id": 558464,
+   "comp": "Serie A",
+   "kickoff": "2027-01-05T19:45:00+00:00",
+   "home": "Milan",
+   "away": "Fiorentina",
+   "p1x2": {
+    "1": 0.6949,
+    "X": 0.1693,
+    "2": 0.1358
+   },
+   "stats_id": null,
+   "stats_prediction": {},
+   "picks": [
+    {
+     "mk": "1X2",
+     "key": "1",
+     "player_id": null,
+     "pick": "Home win (1)",
+     "p": 0.6949
+    },
+    {
+     "mk": "OU",
+     "key": "O",
+     "player_id": null,
+     "pick": "Over 2.5",
+     "p": 0.6857
+    },
+    {
+     "mk": "HTFT",
+     "key": "1/1",
+     "player_id": null,
+     "pick": "HT Home win / FT Home win (1/1)",
+     "p": 0.475
+    }
+   ],
+   "result": null
   }
  ],
  "summary": {
@@ -7826,7 +8130,7 @@
   "matches": 119,
   "brier": 0.5971770421008403
  },
- "updated": "2027-01-01T14:26:30.677883+00:00",
+ "updated": "2027-01-01T21:38:23.425952+00:00",
  "daily_slips": [
   {
    "date": "2026-11-08",
@@ -8295,6 +8599,52 @@
    ],
    "prob": 0.4306059303572004,
    "odds": 2.32,
+   "note": "Each leg is a model estimate. Combined probability assumes separate match outcomes and is approximate.",
+   "hit": null
+  },
+  {
+   "date": "2027-01-02",
+   "updated": "2027-01-01T21:38:23.425952+00:00",
+   "legs": [
+    {
+     "match": "Brighton Hove vs Man United",
+     "mk": "1X2",
+     "key": "1",
+     "pick": "Home win (1)",
+     "p": 0.8506394686317628,
+     "why": "Expected goals: Brighton Hove 2.98, Man United 0.59. Venue-adjusted attack/defence (home 2.18 scored/0.74 conceded; away 1.06 scored/1.98 conceded) plus recent form (2.2 vs 1.8 pts/game last 5). Simulated chances: 85% / 10% / 5%.",
+     "id": 560730,
+     "comp": "Premier League",
+     "kickoff": "2027-01-02T12:30:00+00:00",
+     "hit": null
+    },
+    {
+     "match": "Arsenal vs Ipswich Town",
+     "mk": "1X2",
+     "key": "1",
+     "pick": "Home win (1)",
+     "p": 0.8266411739414316,
+     "why": "Expected goals: Arsenal 3.20, Ipswich Town 0.85. Venue-adjusted attack/defence (home 2.11 scored/1.11 conceded; away 1.09 scored/2.20 conceded) plus recent form (2.2 vs 0.2 pts/game last 5). Simulated chances: 83% / 11% / 6%.",
+     "id": 560725,
+     "comp": "Premier League",
+     "kickoff": "2027-01-02T15:00:00+00:00",
+     "hit": null
+    },
+    {
+     "match": "Fiorentina vs Lazio",
+     "mk": "OU",
+     "key": "O",
+     "pick": "Over 2.5",
+     "p": 0.8261281503086805,
+     "why": "Combined expected goals 4.50. Probability of 3+ goals is 83%, so Over 2.5 is the likelier side.",
+     "id": 558478,
+     "comp": "Serie A",
+     "kickoff": "2027-01-02T14:00:00+00:00",
+     "hit": null
+    }
+   ],
+   "prob": 0.5809115129083013,
+   "odds": 1.72,
    "note": "Each leg is a model estimate. Combined probability assumes separate match outcomes and is approximate.",
    "hit": null
   }
